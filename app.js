@@ -18,14 +18,32 @@ const state = {
 // ---------- Data ----------
 async function load() {
   const get = async (url, fallback) => { try { const r = await fetch(url, { cache: 'no-cache' }); return r.ok ? r.json() : fallback; } catch { return fallback; } };
-  const [col, wish, stats] = await Promise.all([get('data/collection.json', { records: [] }), get('data/wishlist.json', { items: [] }), get('data/stats.json', {})]);
-  state.records = col.records;
-  state.wishlist = wish.items;
-  state.stats = stats;
+  // Fresh from the repo through the site's API; falls back to the deployed files.
+  const live = await get('api/data', null);
+  if (live?.collection?.records) {
+    state.records = live.collection.records;
+    state.wishlist = live.wishlist?.items || [];
+    state.stats = live.stats || {};
+    state.editor = live.editor;
+    state.canSave = live.canSave;
+  } else {
+    const [col, wish, stats] = await Promise.all([get('data/collection.json', { records: [] }), get('data/wishlist.json', { items: [] }), get('data/stats.json', {})]);
+    state.records = col.records;
+    state.wishlist = wish.items;
+    state.stats = stats;
+    state.offline = true;
+  }
+  reindex();
+}
+function reindex() {
   const counts = {};
   for (const r of state.records) counts[r.releaseId] = (counts[r.releaseId] || 0) + 1;
   for (const r of state.records) r.copies = counts[r.releaseId];
-  state.byId = new Map(state.records.map((r) => [r.id, r]));
+  for (const w of state.wishlist) w.wish = true;
+  state.byId = new Map([...state.records, ...state.wishlist].map((r) => [r.id, r]));
+  state.owned = new Set(state.records.map((r) => r.releaseId));
+  state.ownedMasters = new Set(state.records.map((r) => r.masterId).filter(Boolean));
+  state.wanted = new Set(state.wishlist.map((r) => r.releaseId));
 }
 
 const sections = () => {
@@ -81,6 +99,7 @@ function renderShelf() {
   const priced = state.records.some((r) => r.price);
   $('#view').innerHTML = `
     <header class="top">
+      ${labButton()}
       <div class="labs">VINYL BOY LABS</div>
       <h1>Doctor Foundsound</h1>
       <div class="sub"><b>${state.records.length}</b> specimens catalogued${priced ? ` · about <b>${money(totalValue(state.records))}</b>` : ''}</div>
@@ -105,7 +124,8 @@ function renderShelf() {
         </span>
       </div>
     </div>
-    <div id="results"></div>`;
+    <div id="results"></div>
+    ${fab('collection')}`;
 
   const q = $('#q');
   q.addEventListener('input', () => { state.q = q.value; $('#clear').hidden = !q.value; updateResults(); });
@@ -154,7 +174,7 @@ function row(r, right) {
 // ---------- Record detail ----------
 function renderRecord(r) {
   const facts = [
-    ['Section', r.section],
+    ['Section', r.wish ? 'Wish list' : r.section],
     ['Label', r.label],
     ['Catalog #', r.catno],
     ['Released', r.year || 'Unknown'],
@@ -162,6 +182,7 @@ function renderRecord(r) {
     ['Format', r.formatDetail || r.format],
     ['Genre', [...(r.genres || []), ...(r.styles || [])].join(', ')],
     ['Barcode', r.barcode],
+    ['Matrix / runout', (r.matrix || []).join('\n')],
     ['Media', r.mediaCondition],
     ['Sleeve', r.sleeveCondition],
     ['Added', new Date(r.dateAdded + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })],
@@ -175,7 +196,7 @@ function renderRecord(r) {
       <h2>${esc(r.title)}</h2>
       <div class="a">${esc(r.artist)}</div>
       <div class="pills">
-        <span class="pill">${esc(fmtShort(r))}</span>${r.year ? `<span class="pill">${r.year}</span>` : ''}<span class="pill">${esc(r.section)}</span>
+        <span class="pill">${esc(fmtShort(r))}</span>${r.year ? `<span class="pill">${r.year}</span>` : ''}<span class="pill">${esc(r.wish ? 'Wish list' : r.section)}</span>
         ${r.copies > 1 ? `<span class="pill warn">Listed ${r.copies}× — check your shelf</span>` : ''}
       </div>
     </div>
@@ -189,17 +210,16 @@ function renderRecord(r) {
     ${r.notes ? `<div class="section-h">Notes</div><div class="notes">${esc(r.notes)}</div>` : ''}
     <div class="linkrow">
       <a class="btn" href="${esc(r.discogsUrl || `https://www.discogs.com/release/${r.releaseId}`)}" target="_blank" rel="noopener">View on Discogs</a>
-      <button class="btn" disabled>Edit</button>
-    </div>
-    <div class="hint">Editing and replacing covers come in the next update.</div>`;
+    </div>`;
 }
 
 // ---------- Wish list ----------
 function renderWishlist() {
   const items = state.wishlist;
-  $('#view').innerHTML = `<header class="top"><div class="labs">VINYL BOY LABS</div><h1>Wish List</h1><div class="sub"><b>${items.length}</b> specimens wanted</div></header>
+  $('#view').innerHTML = `<header class="top">${labButton()}<div class="labs">VINYL BOY LABS</div><h1>Wish List</h1><div class="sub"><b>${items.length}</b> specimens wanted</div></header>
     ${items.length ? `<div class="list">${items.map((r) => row(r, r.price ? `<b>${money(r.price.value)}</b>` : '')).join('')}</div>`
-      : `<div class="empty"><h3>No specimens requested</h3><div class="quote">“BOYS — the experiment needs MORE RECORDS. Quick-add from your Share sheet is coming soon.”<br>-DOCTOR FOUNDSOUND</div></div>`}`;
+      : `<div class="empty"><h3>No specimens requested</h3><div class="quote">“BOYS — the experiment needs MORE RECORDS. Tap + to request one.”<br>-DOCTOR FOUNDSOUND</div></div>`}
+    ${fab('wishlist')}`;
 }
 
 // ---------- Stats ----------
@@ -243,10 +263,14 @@ function openSheet(id) {
   const r = state.byId.get(id);
   if (!r) return closeSheet();
   renderRecord(r);
+  showSheet();
+}
+function showSheet() {
+  const was = sheet.classList.contains('open');
   sheet.hidden = false;
   $('#sheet-body').scrollTop = 0;
   document.body.style.overflow = 'hidden';
-  requestAnimationFrame(() => requestAnimationFrame(() => sheet.classList.add('open')));
+  if (!was) requestAnimationFrame(() => requestAnimationFrame(() => sheet.classList.add('open')));
 }
 function closeSheet() {
   if (sheet.hidden) return;
@@ -272,12 +296,18 @@ document.addEventListener('click', (e) => {
   if (o) { e.preventDefault(); state.openedInApp = true; location.hash = `#/r/${o.dataset.open}`; }
 });
 
+const rerenderTab = () => { const t = state.tab; state.tab = null; showTab(t); };
 const tabHash = () => ({ shelf: '#/', wishlist: '#/wishlist', stats: '#/stats' }[state.tab || 'shelf']);
 function route() {
   const h = location.hash || '#/';
   if (h.startsWith('#/r/')) {
     if (!state.tab) showTab('shelf');
     return openSheet(decodeURIComponent(h.slice(4)));
+  }
+  if (h.startsWith('#/add') || h === '#/lab') {
+    if (!state.tab) showTab(new URLSearchParams(h.split('?')[1]).get('to') === 'wishlist' ? 'wishlist' : 'shelf');
+    if (h === '#/lab' || !state.editor) return openLab();
+    return openAdd(new URLSearchParams(h.split('?')[1] || ''));
   }
   closeSheet();
   showTab(h === '#/wishlist' ? 'wishlist' : h === '#/stats' ? 'stats' : 'shelf');
@@ -290,6 +320,9 @@ function showTab(tab) {
   ({ shelf: renderShelf, wishlist: renderWishlist, stats: renderStats })[tab]();
   if (prev) window.scrollTo(0, 0);
 }
+
+import { labButton, fab, openLab, openAdd, toast, setup } from './add.js';
+setup({ state, $, esc, money, cover, placeholder, sections, showSheet, closeSheet, reindex, rerenderTab, SECTION_ORDER });
 
 await load();
 addEventListener('hashchange', route);
