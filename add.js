@@ -46,6 +46,7 @@ export function toast(msg) {
 document.addEventListener('click', (e) => {
   const lab = e.target.closest('[data-lab]');
   if (lab) { C.state.openedInApp = true; location.hash = '#/lab'; return; }
+  if (e.target.closest('[data-shortcut]')) { openShortcutHelp(); return; }
   const ed = e.target.closest('[data-edit]');
   if (ed) { openEdit(ed.dataset.edit); return; }
   const add = e.target.closest('[data-add]');
@@ -521,4 +522,29 @@ async function squareJpeg(file, size) {
   c.width = c.height = Math.min(size, s);
   c.getContext('2d').drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, c.width, c.height);
   return c.toDataURL('image/jpeg', 0.85);
+}
+
+// ---------- Share-sheet Shortcut setup ----------
+function openShortcutHelp() {
+  const url = `${location.origin}/api/quickadd`;
+  const steps = [
+    ['Open the <b>Shortcuts</b> app, tap <b>+</b>, and name it <b>Foundsound Wish List</b>.', ''],
+    ['Tap the <b>ⓘ</b> details button and turn on <b>Show in Share Sheet</b>. Set it to receive <b>URLs</b>, <b>Safari web pages</b>, <b>Apple Music</b> and <b>Text</b>. Under <i>If there’s no input</i>, choose <b>Ask For Text</b>.', ''],
+    ['Add the action <b>Get Contents of URL</b>. Paste this address:', url],
+    ['Tap <b>Show More</b> on that action. Set Method to <b>POST</b>. Under Headers, add Key <b>X-Lab-Key</b> with your lab key as the Text.', 'X-Lab-Key'],
+    ['Under Request Body choose <b>JSON</b>, add a Text field with Key <b>input</b>, and set its value to the <b>Shortcut Input</b> variable.', 'input'],
+    ['Add <b>Show Notification</b> and set its text to <b>Contents of URL</b>. Done.', ''],
+  ];
+  body().innerHTML = `<div class="grab"><span class="handle"></span><button class="icon-btn" data-close aria-label="Close">${ICON.close}</button><span></span></div>
+    <div class="pane">
+      <div class="labs">VINYL BOY LABS · FIELD EQUIPMENT</div>
+      <h2>Share-sheet quick add</h2>
+      <div class="quote">“BOYS — spot a specimen in the wild? Tap Share, choose <b>Foundsound Wish List</b>, and it goes straight to the archive. No need to open the app.”<br>-DOCTOR FOUNDSOUND</div>
+      <ol class="steps">${steps.map(([t, copy]) => `<li><div>${t}</div>${copy ? `<button class="copy" data-copy="${C.esc(copy)}"><code>${C.esc(copy)}</code><span>Copy</span></button>` : ''}</li>`).join('')}</ol>
+      <div class="muted small">Works with Discogs links (the exact pressing), Apple Music and Spotify album links (any pressing), most record-store pages, or typed text like <i>white stripes elephant</i>. Run it from your Home Screen to type an album.</div>
+    </div>`;
+  C.showSheet();
+  body().querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.querySelector('span').textContent = 'Copied'; setTimeout(() => (b.querySelector('span').textContent = 'Copy'), 1500); } catch { b.querySelector('span').textContent = 'Press and hold to copy'; }
+  }));
 }

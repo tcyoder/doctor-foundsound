@@ -187,6 +187,7 @@ function renderRecord(r) {
     ['Media', r.mediaCondition],
     ['Sleeve', r.sleeveCondition],
     ['Added', new Date(r.dateAdded + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })],
+    ['For sale', r.wish ? (r.forSale ? `${r.forSale} on Discogs${r.lowest != null ? ` from ${money(r.lowest, 2)}` : ''}` : 'None on Discogs right now') : null],
     ['Discogs owners', r.have != null ? `${r.have.toLocaleString()} have · ${r.want.toLocaleString()} want` : null],
   ].filter(([, v]) => v);
 
@@ -198,7 +199,7 @@ function renderRecord(r) {
       <div class="a">${esc(r.artist)}</div>
       <div class="pills">
         <span class="pill">${esc(fmtShort(r))}</span>${r.year ? `<span class="pill">${r.year}</span>` : ''}<span class="pill">${esc(r.wish ? 'Wish list' : r.section)}</span>
-        ${r.copies > 1 ? `<span class="pill warn">Listed ${r.copies}× — check your shelf</span>` : ''}
+        ${r.copies > 1 && !r.wish ? `<span class="pill warn">Listed ${r.copies}× — check your shelf</span>` : ''}${r.wish && r.anyPressing ? '<span class="pill">Any pressing</span>' : ''}${r.wish && (state.owned.has(r.releaseId) || (r.masterId && state.ownedMasters.has(r.masterId))) ? '<span class="pill warn">You own a copy</span>' : ''}
       </div>
     </div>
     <div class="value">
@@ -211,15 +212,19 @@ function renderRecord(r) {
     ${r.notes ? `<div class="section-h">Notes</div><div class="notes">${esc(r.notes)}</div>` : ''}
     <div class="linkrow">
       ${state.editor ? `<button class="btn primary" data-edit="${esc(r.id)}">${r.wish ? 'Got it / Edit' : 'Edit'}</button>` : ''}
-      <a class="btn" href="${esc(r.discogsUrl || `https://www.discogs.com/release/${r.releaseId}`)}" target="_blank" rel="noopener">View on Discogs</a>
+      <a class="btn" href="${esc(r.wish ? (r.anyPressing && r.masterId ? `https://www.discogs.com/sell/list?master_id=${r.masterId}&format=Vinyl` : `https://www.discogs.com/sell/release/${r.releaseId}`) : r.discogsUrl || `https://www.discogs.com/release/${r.releaseId}`)}" target="_blank" rel="noopener">${r.wish ? 'Shop on Discogs' : 'View on Discogs'}</a>
     </div>`;
 }
 
 // ---------- Wish list ----------
 function renderWishlist() {
-  const items = state.wishlist;
-  $('#view').innerHTML = `<header class="top">${labButton()}<div class="labs">VINYL BOY LABS</div><h1>Wish List</h1><div class="sub"><b>${items.length}</b> specimens wanted</div></header>
-    ${items.length ? `<div class="list">${items.map((r) => row(r, r.price ? `<b>${money(r.price.value)}</b>` : '')).join('')}</div>`
+  const items = [...state.wishlist].sort((a, b) => (b.dateAdded || '').localeCompare(a.dateAdded || ''));
+  const cost = items.reduce((t, r) => t + (r.lowest ?? r.price?.value ?? 0), 0);
+  const right = (r) => r.lowest != null ? `<b>${money(r.lowest)}</b>${r.forSale ? `${r.forSale} for sale` : ''}` : r.forSale === 0 ? '<b>—</b>None for sale' : r.price ? `<b>${money(r.price.value)}</b>est.` : '';
+  $('#view').innerHTML = `<header class="top">${labButton()}<div class="labs">VINYL BOY LABS</div><h1>Wish List</h1>
+      <div class="sub"><b>${items.length}</b> specimens wanted${cost ? ` · about <b>${money(cost)}</b> to complete the experiment` : ''}</div></header>
+    ${state.editor ? `<button class="sharecard" data-shortcut><span class="eyebrow">Quick add</span><span>Send albums here from Safari, Apple Music or Spotify with the Share button</span><span class="chev">›</span></button>` : ''}
+    ${items.length ? `<div class="list">${items.map((r) => row(r, right(r))).join('')}</div>`
       : `<div class="empty"><h3>No specimens requested</h3><div class="quote">“BOYS — the experiment needs MORE RECORDS. Tap + to request one.”<br>-DOCTOR FOUNDSOUND</div></div>`}
     ${fab('wishlist')}`;
 }

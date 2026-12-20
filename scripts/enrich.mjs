@@ -18,7 +18,7 @@ for (const name of files) {
   for (const rec of list) {
     if (!rec.releaseId) continue;
     const needDetails = !rec.enriched;
-    const needPrice = name === 'collection' && (refreshPrices || !rec.price);
+    const needPrice = refreshPrices || !rec.price;
     if (!needDetails && !needPrice) continue;
     try {
       let facts = cache.get(rec.releaseId);
@@ -30,7 +30,8 @@ for (const name of files) {
       }
       const { lowest, forSale, ...keep } = facts;
       Object.assign(rec, keep, { forSale, enriched: true });
-      if (name === 'collection' && needPrice) {
+      if (name === 'wishlist') rec.lowest = lowest;
+      if (needPrice) {
         const p = await priceFor(rec.releaseId, rec.mediaCondition, lowest);
         if (p) rec.price = p;
         await sleep(1100);

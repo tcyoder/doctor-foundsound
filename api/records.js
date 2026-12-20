@@ -18,6 +18,7 @@ async function fromDiscogs(releaseId, extra, condition) {
   const { json: release } = await discogs(`/releases/${releaseId}`);
   const rec = newRecord(release, extra);
   const lowest = rec._lowest; delete rec._lowest;
+  if (extra.wish) { rec.lowest = lowest; delete rec.wish; }
   rec.price = await priceFor(releaseId, condition, lowest);
   return rec;
 }
@@ -45,7 +46,7 @@ export default async function handler(req, res) {
       const rec = await fromDiscogs(releaseId, {
         dateAdded: today(),
         notes: str(b.notes) || '',
-        ...(list === 'collection' ? { section: str(b.section, 40) || 'Standard', mediaCondition, sleeveCondition: str(b.sleeveCondition, 40) || null, rating: null } : {}),
+        ...(list === 'collection' ? { section: str(b.section, 40) || 'Standard', mediaCondition, sleeveCondition: str(b.sleeveCondition, 40) || null, rating: null } : { wish: true }),
       }, mediaCondition);
       const saved = await updateFile(list === 'wishlist' ? 'wishlist.json' : 'collection.json', (doc) => {
         const items = listOf(doc);
@@ -76,7 +77,8 @@ export default async function handler(req, res) {
       const rec = await updateFile('collection.json', (doc) => {
         const items = listOf(doc);
         let k = 1; while (items.some((x) => x.id === `d${wish.releaseId}-${k}`)) k++;
-        const r = { ...wish, ...set, id: `d${wish.releaseId}-${k}`, dateAdded: today(), rating: null };
+        const { lowest, anyPressing, ...keep } = wish;
+        const r = { ...keep, ...set, id: `d${wish.releaseId}-${k}`, dateAdded: today(), rating: null };
         items.push(r);
         return r;
       }, `Got it: ${label(wish)}`);
