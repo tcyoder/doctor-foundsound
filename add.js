@@ -46,6 +46,8 @@ export function toast(msg) {
 document.addEventListener('click', (e) => {
   const lab = e.target.closest('[data-lab]');
   if (lab) { C.state.openedInApp = true; location.hash = '#/lab'; return; }
+  const ed = e.target.closest('[data-edit]');
+  if (ed) { openEdit(ed.dataset.edit); return; }
   const add = e.target.closest('[data-add]');
   if (add) { C.state.openedInApp = true; location.hash = `#/add?to=${add.dataset.add}`; }
 });
@@ -101,7 +103,7 @@ export function openLab() {
 // ---------- Add flow (a small stack of screens inside the sheet) ----------
 let flow;
 export function openAdd(params) {
-  flow = { to: params.get('to') === 'wishlist' ? 'wishlist' : 'collection', stack: [] };
+  flow = { to: params.get('to') === 'wishlist' ? 'wishlist' : 'collection', replace: params.get('replace') || null, stack: [] };
   push(searchView(params.get('q') || ''));
 }
 function push(view) {
@@ -122,9 +124,9 @@ function paint(scroll) {
 function searchView(initial) {
   const v = { q: initial, groups: null, status: 'idle', error: '', chips: [] };
   v.html = () => `
-    <div class="labs">NEW SPECIMEN</div>
+    ${flow.replace ? `<div class="labs">PRESSING CORRECTION</div><h2>Pick the right pressing</h2>` : `<div class="labs">NEW SPECIMEN</div>
     <h2>Add to ${flow.to === 'wishlist' ? 'wish list' : 'collection'}</h2>
-    <div class="seg"><button data-to="collection" class="${flow.to === 'collection' ? 'on' : ''}">Collection</button><button data-to="wishlist" class="${flow.to === 'wishlist' ? 'on' : ''}">Wish list</button></div>
+    <div class="seg"><button data-to="collection" class="${flow.to === 'collection' ? 'on' : ''}">Collection</button><button data-to="wishlist" class="${flow.to === 'wishlist' ? 'on' : ''}">Wish list</button></div>`}
     <form class="search big" id="sform"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input id="aq" type="search" enterkeyhint="search" placeholder="Catalog #, artist and album, or barcode" value="${C.esc(v.q)}" autocomplete="off" autocorrect="off"></form>
     <label class="btn camera">${ICON.camera}<span>Snap the cover or barcode</span><input id="photo" type="file" accept="image/*" hidden></label>
@@ -323,6 +325,7 @@ function releaseView(id) {
            ['Matrix / runout', matrix.map((m) => [m.value, m.description].filter(Boolean).join(' · ')).join('\n')], ['Discogs', r.community ? `${r.community.have.toLocaleString()} have · ${r.community.want.toLocaleString()} want` : '']]
           .filter(([, x]) => x).map(([k, x]) => `<div class="f"><span>${k}</span><span class="pre">${C.esc(x)}</span></div>`).join('')}
       </div>
+      ${flow.replace ? `<div class="field-stack" style="margin-top:20px"><button class="btn primary" id="usethis">Use this pressing</button><div class="muted small center">Your section, condition, rating, notes and cover photo stay the same.</div><div class="err" id="saveerr" hidden></div></div>` : `
       <form id="addform" class="field-stack" style="margin-top:20px">
         <div class="seg"><button type="button" data-to="collection" class="${!wish ? 'on' : ''}">Collection</button><button type="button" data-to="wishlist" class="${wish ? 'on' : ''}">Wish list</button></div>
         ${wish ? '' : `
@@ -334,10 +337,17 @@ function releaseView(id) {
         <label class="fld"><span>Notes</span><textarea name="notes" rows="2" placeholder="${wish ? 'Where you saw it, price to beat…' : 'Where you found it, what you paid…'}"></textarea></label>
         <button class="btn primary" type="submit" ${v.saving ? 'disabled' : ''}>${v.saving ? 'Cataloguing…' : wish ? 'Add to wish list' : 'Add to collection'}</button>
         <div class="err" id="saveerr" hidden></div>
-      </form>
+      </form>`}
       <a class="link center" href="${C.esc(r.uri)}" target="_blank" rel="noopener">See this pressing on Discogs</a>`;
   };
   v.mount = (root) => {
+    C.$('#usethis', root)?.addEventListener('click', async (e) => {
+      const btn = e.currentTarget; btn.disabled = true; btn.textContent = 'Recalibrating…';
+      try {
+        const { record } = await api('api/records', { method: 'PATCH', body: JSON.stringify({ id: flow.replace, releaseId: v.r.id }) });
+        saveLocal(record); toast('PRESSING CORRECTED'); C.openSheet(record.id);
+      } catch (err) { const el = C.$('#saveerr', root); el.hidden = false; el.textContent = err.message; btn.disabled = false; btn.textContent = 'Use this pressing'; }
+    });
     const form = C.$('#addform', root); if (!form) return;
     root.querySelectorAll('[data-to]').forEach((b) => b.addEventListener('click', () => { flow.to = b.dataset.to; paint(body().scrollTop); }));
     form.addEventListener('submit', async (e) => {
@@ -374,4 +384,141 @@ function loadScript(src) {
     const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => fail(new Error('Could not load the photo reader. Check your connection.'));
     document.head.append(s);
   }));
+}
+
+// ---------- Editing ----------
+function saveLocal(rec, removedId) {
+  const s = C.state;
+  if (removedId) { s.records = s.records.filter((x) => x.id !== removedId); s.wishlist = s.wishlist.filter((x) => x.id !== removedId); }
+  if (rec) {
+    const list = rec.id.startsWith('w') ? s.wishlist : s.records;
+    const at = list.findIndex((x) => x.id === rec.id);
+    if (at >= 0) list[at] = rec; else list.push(rec);
+  }
+  C.reindex(); C.rerenderTab();
+}
+
+function guessFromRecord(r) {
+  const f = r.format || '', t = `${r.title} ${(r.genres || []).join(' ')} ${(r.styles || []).join(' ')}`;
+  if (/Box/.test(f)) return 'Box Sets';
+  if (/7"/.test(f)) return '45s';
+  if (/christmas|holiday|xmas/i.test(t)) return 'Christmas';
+  if (/disney/i.test(`${r.label} ${r.title}`)) return 'Disney';
+  if (/Stage & Screen|Soundtrack|Score/.test(t)) return 'Soundtracks';
+  return 'Standard';
+}
+
+const gradeSelect = (name, cur) => `<select name="${name}"><option value="">Not graded</option>${GRADES.map((g) => `<option value="${g}" ${g === cur ? 'selected' : ''}>${g.match(/\((.+)\)/)[1]}</option>`).join('')}</select>`;
+const sectionSelect = (cur) => `<select name="section">${[...new Set([...C.SECTION_ORDER, ...C.sections()])].map((x) => `<option ${x === cur ? 'selected' : ''}>${C.esc(x)}</option>`).join('')}</select>`;
+
+export function openEdit(id) {
+  const r = C.state.byId.get(id); if (!r) return;
+  const wish = Boolean(r.wish);
+  const e = { rating: r.rating || 0, armed: false, coverBusy: false };
+
+  const render = () => {
+    // Keep anything typed but not yet saved when the screen redraws.
+    for (const fid of ['editform', 'moveform']) { const f = C.$(`#${fid}`); if (f) e[fid] = Object.fromEntries(new FormData(f)); }
+    const d = e.editform || {}, m = e.moveform || {};
+    body().innerHTML = `<div class="grab"><span class="handle"></span><button class="icon-btn" data-backrec aria-label="Back">${ICON.back}</button><button class="icon-btn" data-close aria-label="Close">${ICON.close}</button></div>
+    <div class="pane">
+      <div class="labs">SPECIMEN MAINTENANCE</div>
+      <div class="vhead" style="margin-top:6px"><div class="editcover">${C.cover(r, { badge: false })}${e.coverBusy ? '<span class="covbusy"><span class="spin"></span></span>' : ''}</div>
+        <div><h2 class="sm">${C.esc(r.title)}</h2><div class="a">${C.esc(r.artist)}</div><div class="muted small">${C.esc(r.label)} · ${C.esc(r.catno)}</div></div></div>
+      <div class="two">
+        <label class="btn">${ICON.camera}<span>My cover photo</span><input id="covfile" type="file" accept="image/*" hidden></label>
+        ${r.customCover ? '<button class="btn" id="covreset">Discogs cover</button>' : '<button class="btn" id="repick">Wrong pressing?</button>'}
+      </div>
+
+      ${wish ? `
+      <div class="section-h nopad">Got it?</div>
+      <form id="moveform" class="field-stack">
+        <label class="fld"><span>Shelf section</span>${sectionSelect(m.section || guessFromRecord(r))}</label>
+        <div class="two"><label class="fld"><span>Record</span>${gradeSelect('mediaCondition', m.mediaCondition)}</label><label class="fld"><span>Sleeve</span>${gradeSelect('sleeveCondition', m.sleeveCondition)}</label></div>
+        <button class="btn primary" type="submit">Move to my shelf</button>
+      </form>
+      <div class="section-h nopad">Wish list notes</div>
+      <form id="editform" class="field-stack">
+        <label class="fld"><textarea name="notes" rows="3" placeholder="Where you saw it, price to beat…">${C.esc(d.notes ?? r.notes ?? '')}</textarea></label>
+        <button class="btn" type="submit">Save notes</button>
+      </form>` : `
+      <form id="editform" class="field-stack" style="margin-top:18px">
+        <label class="fld"><span>Shelf section</span>${sectionSelect(d.section ?? r.section)}</label>
+        <div class="two"><label class="fld"><span>Record</span>${gradeSelect('mediaCondition', d.mediaCondition ?? r.mediaCondition)}</label><label class="fld"><span>Sleeve</span>${gradeSelect('sleeveCondition', d.sleeveCondition ?? r.sleeveCondition)}</label></div>
+        <div class="fld"><span>Your rating</span><div class="stars">${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-star="${n}" class="${n <= e.rating ? 'on' : ''}" aria-label="${n} stars">★</button>`).join('')}</div></div>
+        <label class="fld"><span>Notes</span><textarea name="notes" rows="3" placeholder="Where you found it, what you paid…">${C.esc(d.notes ?? r.notes ?? '')}</textarea></label>
+        <button class="btn primary" type="submit">Save changes</button>
+      </form>`}
+      ${r.customCover ? '<button class="link center" id="repick2" style="width:100%">Wrong pressing? Pick a different one</button>' : ''}
+      <div class="err" id="editerr" hidden></div>
+      <button class="btn danger ${e.armed ? 'armed' : ''}" id="del">${e.armed ? 'Tap again to remove for good' : wish ? 'Remove from wish list' : 'Remove from collection'}</button>
+    </div>`;
+    wire();
+  };
+
+  const fail = (err) => { const el = C.$('#editerr'); el.hidden = false; el.textContent = err.message; };
+  const done = (rec, msg, removed) => { saveLocal(rec, removed); toast(msg); if (rec) C.openSheet(rec.id); };
+
+  function wire() {
+    const root = body();
+    C.$('[data-backrec]', root).addEventListener('click', () => C.openSheet(id));
+    root.querySelectorAll('[data-star]').forEach((b) => b.addEventListener('click', () => {
+      const n = Number(b.dataset.star); e.rating = e.rating === n ? 0 : n;
+      root.querySelectorAll('[data-star]').forEach((x) => x.classList.toggle('on', Number(x.dataset.star) <= e.rating));
+    }));
+    C.$('#editform', root)?.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const btn = ev.target.querySelector('[type=submit]'); btn.disabled = true; btn.textContent = 'Saving…';
+      const set = Object.fromEntries(new FormData(ev.target));
+      if (!wish) set.rating = e.rating || null;
+      try { const { record } = await api('api/records', { method: 'PATCH', body: JSON.stringify({ id, set }) }); done(record, 'SPECIMEN UPDATED'); }
+      catch (err) { fail(err); btn.disabled = false; btn.textContent = 'Save changes'; }
+    });
+    C.$('#moveform', root)?.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const btn = ev.target.querySelector('[type=submit]'); btn.disabled = true; btn.textContent = 'Shelving…';
+      try {
+        const { record, removed } = await api('api/records', { method: 'POST', body: JSON.stringify({ action: 'move', id, ...Object.fromEntries(new FormData(ev.target)) }) });
+        saveLocal(null, removed); done(record, 'SPECIMEN ACQUIRED');
+        location.replace(`#/r/${encodeURIComponent(record.id)}`);
+      } catch (err) { fail(err); btn.disabled = false; btn.textContent = 'Move to my shelf'; }
+    });
+    const repick = () => openAdd(new URLSearchParams({ replace: id, q: r.catno && r.catno !== 'none' ? r.catno : `${r.artist} ${r.title}` }));
+    C.$('#repick', root)?.addEventListener('click', repick);
+    C.$('#repick2', root)?.addEventListener('click', repick);
+    C.$('#covreset', root)?.addEventListener('click', async () => {
+      try { const { record } = await api('api/records', { method: 'PATCH', body: JSON.stringify({ id, clearCover: true }) }); saveLocal(record); Object.assign(r, record); delete r.customCover; toast('COVER RESTORED'); render(); }
+      catch (err) { fail(err); }
+    });
+    C.$('#covfile', root).addEventListener('change', async (ev) => {
+      const f = ev.target.files[0]; if (!f) return;
+      e.coverBusy = true; render();
+      try {
+        const image = await squareJpeg(f, 1000);
+        const { record } = await api('api/cover', { method: 'POST', body: JSON.stringify({ id, image }) });
+        saveLocal(record); Object.assign(r, record); e.coverBusy = false; toast('COVER PHOTOGRAPHED'); render();
+      } catch (err) { e.coverBusy = false; render(); fail(err); }
+    });
+    C.$('#del', root).addEventListener('click', async (ev) => {
+      if (!e.armed) { e.armed = true; ev.currentTarget.classList.add('armed'); ev.currentTarget.textContent = 'Tap again to remove for good'; setTimeout(() => { e.armed = false; const b = C.$('#del'); if (b) { b.classList.remove('armed'); b.textContent = wish ? 'Remove from wish list' : 'Remove from collection'; } }, 4000); return; }
+      ev.currentTarget.disabled = true; ev.currentTarget.textContent = 'Removing…';
+      try {
+        await api(`api/records?id=${encodeURIComponent(id)}`, { method: 'DELETE' });
+        saveLocal(null, id); toast('SPECIMEN REMOVED');
+        C.state.openedInApp = false; location.replace(C.tabHash());
+      } catch (err) { fail(err); }
+    });
+  }
+  render();
+  C.showSheet();
+  body().scrollTop = 0;
+}
+
+async function squareJpeg(file, size) {
+  const img = await createImageBitmap(file);
+  const s = Math.min(img.width, img.height);
+  const c = document.createElement('canvas');
+  c.width = c.height = Math.min(size, s);
+  c.getContext('2d').drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, c.width, c.height);
+  return c.toDataURL('image/jpeg', 0.85);
 }

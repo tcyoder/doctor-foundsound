@@ -183,6 +183,7 @@ function renderRecord(r) {
     ['Genre', [...(r.genres || []), ...(r.styles || [])].join(', ')],
     ['Barcode', r.barcode],
     ['Matrix / runout', (r.matrix || []).join('\n')],
+    ['Your rating', r.rating ? '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating) : null],
     ['Media', r.mediaCondition],
     ['Sleeve', r.sleeveCondition],
     ['Added', new Date(r.dateAdded + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })],
@@ -209,6 +210,7 @@ function renderRecord(r) {
     ${r.tracklist?.length ? `<div class="section-h">Tracklist</div><div class="tracks">${r.tracklist.map((t) => `<div class="tr"><span class="p">${esc(t.p)}</span><span>${esc(t.t)}</span><span class="d">${esc(t.d || '')}</span></div>`).join('')}</div>` : ''}
     ${r.notes ? `<div class="section-h">Notes</div><div class="notes">${esc(r.notes)}</div>` : ''}
     <div class="linkrow">
+      ${state.editor ? `<button class="btn primary" data-edit="${esc(r.id)}">${r.wish ? 'Got it / Edit' : 'Edit'}</button>` : ''}
       <a class="btn" href="${esc(r.discogsUrl || `https://www.discogs.com/release/${r.releaseId}`)}" target="_blank" rel="noopener">View on Discogs</a>
     </div>`;
 }
@@ -322,7 +324,7 @@ function showTab(tab) {
 }
 
 import { labButton, fab, openLab, openAdd, toast, setup } from './add.js';
-setup({ state, $, esc, money, cover, placeholder, sections, showSheet, closeSheet, reindex, rerenderTab, SECTION_ORDER });
+setup({ state, $, esc, money, cover, placeholder, sections, showSheet, closeSheet, reindex, rerenderTab, openSheet, tabHash, SECTION_ORDER });
 
 await load();
 addEventListener('hashchange', route);

@@ -234,3 +234,16 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 700; margin: 0; letter-spac
 
 .vhead .cover.ph .pt, .vhead .cover.ph .pa { display: none; }
 .pane .row .cover.ph .pt { display: none; }
+
+/* ---------- Editing ---------- */
+.editcover { width: 92px; flex: none; position: relative; }
+.covbusy { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(0,0,0,.55); border-radius: 6px; z-index: 3; }
+.pane .two .btn { gap: 6px; font-size: 13.5px; height: 44px; }
+.pane .two .btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; }
+.section-h.nopad { padding: 24px 0 8px; }
+.stars { display: flex; gap: 4px; }
+.stars button { font-size: 30px; line-height: 1; color: var(--surface-2); padding: 4px 2px; }
+.stars button.on { color: var(--accent); }
+.btn.danger { width: 100%; margin-top: 26px; color: #f0a08f; background: transparent; border: 1px solid rgba(208,88,63,.35); }
+.btn.danger.armed { background: var(--red); color: #fff; border-color: var(--red); }
+button.link { background: none; }
