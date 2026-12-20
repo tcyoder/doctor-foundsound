@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:07:02.430Z",
+ "updated": "2026-12-20T21:45:08.171Z",
  "records": [
   {
    "id": "d528627-1",
@@ -37363,6 +37363,167 @@
     "basis": "Suggested · VG+",
     "updated": "2026-12-20"
    }
+  },
+  {
+   "releaseId": 39283580,
+   "artist": "The Raconteurs",
+   "artistSort": "raconteurs",
+   "title": "Broken Boy Soldiers XX",
+   "label": "Third Man Records",
+   "catno": "TMR-1189",
+   "format": "LP, Coke Bottle Clear + LP, Green Translucent [Grand Green] + LP, Metallic Copper + Box",
+   "year": 2026,
+   "cover": "https://i.discogs.com/IggXvanrMBrNmTPiKjYtbAfg70frv2NBv3JqD1CJCNU/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjgz/NTgwLTE3OTcyMjE3/OTYtMjQyMC5qcGVn.jpeg",
+   "thumb": "https://i.discogs.com/OyUWAGGWLcpr18XuYesxTGn0AbSF7r6rofKREjXKvcs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjgz/NTgwLTE3OTcyMjE3/OTYtMjQyMC5qcGVn.jpeg",
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Alternative Rock",
+    "Garage Rock"
+   ],
+   "country": "US",
+   "masterId": null,
+   "formatDetail": "Vinyl LP Coke Bottle Clear + Vinyl LP Green Translucent [Grand Green] + Vinyl LP Metallic Copper + Box Set",
+   "barcode": null,
+   "tracklist": [
+    {
+     "p": "A1",
+     "t": "Level",
+     "d": ""
+    },
+    {
+     "p": "A2",
+     "t": "Intimate Secretary",
+     "d": ""
+    },
+    {
+     "p": "A3",
+     "t": "Hands",
+     "d": ""
+    },
+    {
+     "p": "A4",
+     "t": "Steady, As She Goes",
+     "d": ""
+    },
+    {
+     "p": "B1",
+     "t": "Together",
+     "d": ""
+    },
+    {
+     "p": "B2",
+     "t": "A House Is Not A Motel",
+     "d": ""
+    },
+    {
+     "p": "B3",
+     "t": "Store Bought Bones",
+     "d": ""
+    },
+    {
+     "p": "B4",
+     "t": "Call It A Day",
+     "d": ""
+    },
+    {
+     "p": "C1",
+     "t": "Yellow Sun",
+     "d": ""
+    },
+    {
+     "p": "C2",
+     "t": "Broken Boy Soldier",
+     "d": ""
+    },
+    {
+     "p": "C3",
+     "t": "Five On The Five",
+     "d": ""
+    },
+    {
+     "p": "D1",
+     "t": "Blue Veins",
+     "d": ""
+    },
+    {
+     "p": "D2",
+     "t": "Headin' For The Texas Border",
+     "d": ""
+    },
+    {
+     "p": "E1",
+     "t": "Steady, As She Goes (Studio Demo)",
+     "d": ""
+    },
+    {
+     "p": "E2",
+     "t": "Mech Royal (Studio Demo)",
+     "d": ""
+    },
+    {
+     "p": "E3",
+     "t": "Level (Studio Demo)",
+     "d": ""
+    },
+    {
+     "p": "E4",
+     "t": "Blue Veins (Alternate Studio Take)",
+     "d": ""
+    },
+    {
+     "p": "F1",
+     "t": "Steady, As She Goes (Alternate Studio Take, No Vocals)",
+     "d": ""
+    },
+    {
+     "p": "F2",
+     "t": "Yellow Sun (Alternate Studio Take Rough Guide Vocals)",
+     "d": ""
+    },
+    {
+     "p": "F3",
+     "t": "Store Bought Bones (Alternate Studio Take, No Vocals)",
+     "d": ""
+    },
+    {
+     "p": "F4",
+     "t": "Bedridden Blues AKA The Bane Rendition (Alternate Studio Take)",
+     "d": ""
+    },
+    {
+     "p": "F5",
+     "t": "Hands (Partial Studio Fragment)",
+     "d": ""
+    }
+   ],
+   "have": 706,
+   "want": 26,
+   "discogsUrl": "https://www.discogs.com/release/39283580-The-Raconteurs-Broken-Boy-Soldiers-XX",
+   "forSale": 19,
+   "matrix": [
+    "TMR1189 A TMM TMP WAR TAKE A SIP OF WATER · Side A runout",
+    "TMR1189 B TMM TMP WAR MIDDLE OF THE SONG · Side B runout",
+    "TMR1189 C TMM TMP WAR DON'T TELL ANYONE... · Side C runout",
+    "TMR1189 D TMM TMP WAR ...MAYBE THE SECOND SHOW? · Side D runout",
+    "TMR1189 E TMM TMP WAR ANICAL TY · Side E runout",
+    "TMR1189 F TMM TMP WAR THRILLER ADJACENT · Side F runout"
+   ],
+   "enriched": true,
+   "dateAdded": "2026-12-20",
+   "notes": "Bought from Third Man vault subscription",
+   "section": "Box Sets",
+   "mediaCondition": "Near Mint (NM or M-)",
+   "sleeveCondition": "Near Mint (NM or M-)",
+   "rating": null,
+   "price": {
+    "value": 81.73,
+    "currency": "USD",
+    "basis": "Suggested · NM or M-",
+    "updated": "2026-12-20"
+   },
+   "id": "d39283580-1"
   }
  ]
 }
