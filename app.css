@@ -232,5 +232,5 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 700; margin: 0; letter-spac
 .field-stack .btn { flex: none; width: 100%; }
 .link { color: var(--accent); font-size: 14px; padding: 18px 0 4px; }
 
-.vhead .cover.ph .pt { font-size: 11px; -webkit-line-clamp: 3; } .vhead .cover.ph .pa { display: none; }
+.vhead .cover.ph .pt, .vhead .cover.ph .pa { display: none; }
 .pane .row .cover.ph .pt { display: none; }

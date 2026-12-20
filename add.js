@@ -126,7 +126,7 @@ function searchView(initial) {
     <h2>Add to ${flow.to === 'wishlist' ? 'wish list' : 'collection'}</h2>
     <div class="seg"><button data-to="collection" class="${flow.to === 'collection' ? 'on' : ''}">Collection</button><button data-to="wishlist" class="${flow.to === 'wishlist' ? 'on' : ''}">Wish list</button></div>
     <form class="search big" id="sform"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="aq" type="search" enterkeyhint="search" placeholder="Artist and album, or a barcode" value="${C.esc(v.q)}" autocomplete="off" autocorrect="off"></form>
+      <input id="aq" type="search" enterkeyhint="search" placeholder="Catalog #, artist and album, or barcode" value="${C.esc(v.q)}" autocomplete="off" autocorrect="off"></form>
     <label class="btn camera">${ICON.camera}<span>Snap the cover or barcode</span><input id="photo" type="file" accept="image/*" hidden></label>
     ${v.chips.length ? `<div class="ocr"><div class="muted small">Words the Doctor found. Tap to search:</div><div class="chips wrap">${v.chips.map((c) => `<button class="chip" data-chip="${C.esc(c)}">${C.esc(c)}</button>`).join('')}</div></div>` : ''}
     <div id="aresults">${results(v)}</div>`;
@@ -139,7 +139,8 @@ function searchView(initial) {
     C.$('#photo', root).addEventListener('change', (e) => { const f = e.target.files[0]; if (f) readPhoto(f); e.target.value = ''; });
     root.querySelectorAll('[data-group]').forEach((b) => b.addEventListener('click', () => {
       const g = v.groups[Number(b.dataset.group)];
-      push(g.masterId ? versionsView(g) : releaseView(g.items[0].id));
+      const exact = g.items.filter((r) => r._cat);
+      push(exact.length === 1 ? releaseView(exact[0].id) : g.masterId ? versionsView(g) : releaseView(g.items[0].id));
     }));
   };
   const refresh = () => { if (flow.stack.at(-1) === v) paint(body().scrollTop); };
@@ -152,8 +153,17 @@ function searchView(initial) {
       const path = /^\d{8,14}$/.test(digits)
         ? `/database/search?type=release&barcode=${digits}&per_page=50`
         : `/database/search?type=release&format=Vinyl&per_page=60&q=${encodeURIComponent(q)}`;
-      const { results: list = [] } = await discogs(path);
-      v.groups = group(list);
+      // Anything with a number in it might be a catalog #: search that field too and put its hits first.
+      const isBarcode = /^\d{8,14}$/.test(digits);
+      const tryCat = !isBarcode && /\d/.test(q) && q.length <= 24;
+      const [main, cat] = await Promise.all([
+        discogs(path),
+        tryCat ? discogs(`/database/search?type=release&format=Vinyl&per_page=50&catno=${encodeURIComponent(q)}`).catch(() => ({ results: [] })) : { results: [] },
+      ]);
+      const catHits = (cat.results || []).map((r) => ({ ...r, _cat: true }));
+      const seen = new Set(catHits.map((r) => r.id));
+      const list = [...catHits, ...(main.results || []).filter((r) => !seen.has(r.id))];
+      v.groups = group(list, tryCat ? q : null);
       v.status = 'done';
       if (/^\d{8,14}$/.test(digits) && list.length === 1) { refresh(); return push(releaseView(list[0].id)); }
     } catch (e) { v.status = 'error'; v.error = e.message; }
@@ -186,7 +196,7 @@ function searchView(initial) {
   return v;
 }
 
-function group(list) {
+function group(list, catQuery) {
   const map = new Map();
   for (const r of list) {
     const key = r.master_id ? `m${r.master_id}` : `r${r.id}`;
@@ -196,6 +206,7 @@ function group(list) {
     }
     const g = map.get(key);
     g.items.push(r);
+    if (r._cat) { g.catMatch = true; g.catno = g.catno || r.catno || catQuery; }
     if (!g.cover && !noImg(r.cover_image)) g.cover = r.cover_image;
     if (r.year) g.years.push(Number(r.year));
   }
@@ -207,7 +218,7 @@ function group(list) {
 }
 
 function results(v) {
-  if (v.status === 'idle') return `<div class="tips"><div class="quote">“Describe the specimen, VINYL BOY. Artist and album works best: <i>white stripes elephant</i>. The barcode on the back finds the exact pressing.”<br>-DOCTOR FOUNDSOUND</div></div>`;
+  if (v.status === 'idle') return `<div class="tips"><div class="quote">“Describe the specimen, VINYL BOY. The catalog # from the spine finds your exact pressing fastest: <i>TMR200</i>. Artist and album works too: <i>white stripes elephant</i>.”<br>-DOCTOR FOUNDSOUND</div></div>`;
   if (v.status === 'loading') return `<div class="working"><span class="spin"></span>Consulting the archives…</div>`;
   if (v.status === 'photo') return `<div class="working"><span class="spin"></span>Analyzing specimen…</div>`;
   if (v.status === 'reading') return `<div class="working"><span class="spin"></span>Reading the cover… (first time takes a few seconds)</div>`;
@@ -216,7 +227,7 @@ function results(v) {
   return `<div class="rows-h">${v.groups.length} ${v.groups.length === 1 ? 'album' : 'albums'} found</div>` + v.groups.map((g, i) => {
     const yrs = g.years.length ? (Math.min(...g.years) === Math.max(...g.years) ? Math.min(...g.years) : `${Math.min(...g.years)}–${Math.max(...g.years)}`) : '';
     return `<button class="row" data-group="${i}">${thumb(g.cover, g)}<div class="mid"><div class="t">${C.esc(g.title)}</div><div class="a">${C.esc(g.artist)}</div>
-      <div class="meta">${g.masterId ? 'All pressings' : 'Single pressing'}${yrs ? ` · ${yrs}` : ''}${g.owned ? ' · <span class="tag own">On your shelf</span>' : ''}${g.wanted ? ' · <span class="tag">Wanted</span>' : ''}</div></div><span class="chev">›</span></button>`;
+      <div class="meta">${g.catMatch ? `<span class="tag">Catalog # ${C.esc(g.catno)}</span> · ` : ''}${g.masterId ? 'All pressings' : 'Single pressing'}${yrs ? ` · ${yrs}` : ''}${g.owned ? ' · <span class="tag own">On your shelf</span>' : ''}${g.wanted ? ' · <span class="tag">Wanted</span>' : ''}</div></div><span class="chev">›</span></button>`;
   }).join('');
 }
 
@@ -224,7 +235,7 @@ const thumb = (src, r) => (noImg(src) ? C.placeholder({ title: r.title || '', ar
 
 // --- Pressing picker ---
 function versionsView(g) {
-  const v = { versions: [], page: 0, pages: 1, filter: '', country: '', status: 'loading', error: '' };
+  const v = { versions: [], page: 0, pages: 1, filter: g.catMatch && g.catno ? g.catno : '', country: '', status: 'loading', error: '' };
   const load = async () => {
     try {
       const d = await discogs(`/masters/${g.masterId}/versions?format=Vinyl&per_page=100&sort=released&sort_order=asc&page=${v.page + 1}`);
