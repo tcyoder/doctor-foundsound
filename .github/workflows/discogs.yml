@@ -1,0 +1,43 @@
+name: Update from Discogs
+
+on:
+  schedule:
+    - cron: '17 9 1 * *'   # 1st of every month: refresh prices
+  workflow_dispatch:
+    inputs:
+      prices:
+        description: 'Refresh every price too'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: data-writes
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Fetch covers, details and prices
+        env:
+          DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
+          DISCOGS_USERNAME: ${{ vars.DISCOGS_USERNAME || 'tom5643' }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.prices }}" = "true" ]; then
+            node scripts/enrich.mjs --prices
+          else
+            node scripts/enrich.mjs
+          fi
+      - name: Save changes
+        run: |
+          git config user.name "vinyl-bot"
+          git config user.email "vinyl-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Discogs update $(date +%F)" && git pull --rebase && git push)

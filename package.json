@@ -1,0 +1,12 @@
+{
+  "name": "doctor-foundsound",
+  "scripts": {
+    "import": "node scripts/import-discogs-csv.mjs",
+    "enrich": "node scripts/enrich.mjs"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3"
+  },
+  "type": "module",
+  "private": true
+}
