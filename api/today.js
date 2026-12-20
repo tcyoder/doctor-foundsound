@@ -18,6 +18,13 @@ export default async function handler(req, res) {
     artist: r.artist,
     year: r.year,
     section: r.section,
+    label: (r.label || '').split(', ')[0] || null,
+    catno: r.catno && r.catno !== 'none' ? r.catno : null,
+    format: (r.format || '').split(',')[0].replace(/(\d)x/, '$1×') || null,
+    genre: (r.styles || r.genres || [])[0] || null,
+    value: r.price?.value ?? null,
+    tracks: (r.tracklist || []).slice(0, 16).map((t) => ({ p: t.p, t: t.t, d: t.d || '' })),
+    count: doc.records.length,
     cover: r.customCover ? new URL(r.customCover, host).href : r.cover || null,
     url: `${host}/#/r/${encodeURIComponent(r.id)}`,
   });
