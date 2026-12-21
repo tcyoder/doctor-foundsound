@@ -1,4 +1,83 @@
 {
- "updated": "2026-12-20T15:07:02.434Z",
- "items": []
+ "updated": "2026-12-21T02:42:09.994Z",
+ "items": [
+  {
+   "releaseId": 35175349,
+   "artist": "Casiopea",
+   "artistSort": "casiopea",
+   "title": "Mint Jams",
+   "label": "Alfa, Great Tracks",
+   "catno": "MHJL 449",
+   "format": "LP, Album, RE, RM, RP, Clear Green",
+   "year": 2025,
+   "cover": "https://i.discogs.com/B-GWmuyGi1FiC9M8rUtVv1_J_Bf5X8rhrOYN1EwhcOs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTc1/MzQ5LTE3NTg4NzAw/ODMtMzc0Ni5qcGVn.jpeg",
+   "thumb": "https://i.discogs.com/zVqRM2EM43i0BQ0EnJHnojk0FKzKl2lwRS9G_z7hYWQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTc1/MzQ5LTE3NTg4NzAw/ODMtMzc0Ni5qcGVn.jpeg",
+   "genres": [
+    "Jazz"
+   ],
+   "styles": [
+    "Fusion"
+   ],
+   "country": "Japan",
+   "masterId": 287930,
+   "formatDetail": "Vinyl LP Album Reissue Remastered Repress Stereo Clear Green",
+   "barcode": "4 547366 752038",
+   "tracklist": [
+    {
+     "p": "A1",
+     "t": "Take Me",
+     "d": "4:49"
+    },
+    {
+     "p": "A2",
+     "t": "Asayake",
+     "d": "4:58"
+    },
+    {
+     "p": "A3",
+     "t": "Midnight Rendezvous",
+     "d": "4:57"
+    },
+    {
+     "p": "A4",
+     "t": "Time Limit",
+     "d": "2:37"
+    },
+    {
+     "p": "B1",
+     "t": "Domino Line",
+     "d": "7:20"
+    },
+    {
+     "p": "B2",
+     "t": "Tears Of The Star",
+     "d": "4:28"
+    },
+    {
+     "p": "B3",
+     "t": "Swear",
+     "d": "6:47"
+    }
+   ],
+   "have": 2656,
+   "want": 2211,
+   "discogsUrl": "https://www.discogs.com/release/35175349-Casiopea-Mint-Jams",
+   "forSale": 27,
+   "matrix": [
+    "MHJL-185-A BG 1 (17) ¤ ¤ · Runout Side A",
+    "MHJL-185-B BG 1 (18) ¤ ¤ · Runout Side B"
+   ],
+   "enriched": true,
+   "dateAdded": "2026-12-20",
+   "notes": "",
+   "lowest": 39.99,
+   "price": {
+    "value": 58.49,
+    "currency": "USD",
+    "basis": "Suggested · VG+",
+    "updated": "2026-12-21"
+   },
+   "id": "w35175349"
+  }
+ ]
 }
