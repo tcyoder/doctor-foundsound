@@ -10,6 +10,7 @@ const hash = (s) => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c
 const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 
 const state = {
+  lists: [],
   records: [], wishlist: [], stats: {},
   section: store.get('section', 'All'), q: '', sort: store.get('sort', 'shelf'), view: store.get('view', 'grid'),
   tab: null,
@@ -24,10 +25,12 @@ async function load() {
     state.records = live.collection.records;
     state.wishlist = live.wishlist?.items || [];
     state.stats = live.stats || {};
+    state.lists = live.lists?.lists || [];
     state.editor = live.editor;
     state.canSave = live.canSave;
   } else {
-    const [col, wish, stats] = await Promise.all([get('data/collection.json', { records: [] }), get('data/wishlist.json', { items: [] }), get('data/stats.json', {})]);
+    const [col, wish, stats, lists] = await Promise.all([get('data/collection.json', { records: [] }), get('data/wishlist.json', { items: [] }), get('data/stats.json', {}), get('data/lists.json', { lists: [] })]);
+    state.lists = lists.lists || [];
     state.records = col.records;
     state.wishlist = wish.items;
     state.stats = stats;
@@ -210,8 +213,9 @@ function renderRecord(r) {
     <div class="facts">${facts.map(([k, v]) => `<div class="f"><span>${k}</span><span>${esc(v)}</span></div>`).join('')}</div>
     ${r.tracklist?.length ? `<div class="section-h">Tracklist</div><div class="tracks">${r.tracklist.map((t) => `<div class="tr"><span class="p">${esc(t.p)}</span><span>${esc(t.t)}</span><span class="d">${esc(t.d || '')}</span></div>`).join('')}</div>` : ''}
     ${r.notes ? `<div class="section-h">Notes</div><div class="notes">${esc(r.notes)}</div>` : ''}
+    ${listsFor(r.id).length ? `<div class="section-h">On your lists</div><div class="pills" style="justify-content:flex-start;padding:0 18px">${listsFor(r.id).map((l) => `<a class="pill link-pill" href="#/list/${esc(l.id)}">${esc(l.name)}${l.ranked ? ` · #${l.items.filter((x) => state.byId.has(x)).indexOf(r.id) + 1}` : ''}</a>`).join('')}</div>` : ''}
     <div class="linkrow">
-      ${state.editor ? `<button class="btn primary" data-edit="${esc(r.id)}">${r.wish ? 'Got it / Edit' : 'Edit'}</button>` : ''}
+      ${state.editor ? `<button class="btn primary" data-edit="${esc(r.id)}">${r.wish ? 'Got it / Edit' : 'Edit'}</button><button class="btn" data-addtolist="${esc(r.id)}">Add to list</button>` : ''}
       <a class="btn" href="${esc(r.wish ? (r.anyPressing && r.masterId ? `https://www.discogs.com/sell/list?master_id=${r.masterId}&format=Vinyl` : `https://www.discogs.com/sell/release/${r.releaseId}`) : r.discogsUrl || `https://www.discogs.com/release/${r.releaseId}`)}" target="_blank" rel="noopener">${r.wish ? 'Shop on Discogs' : 'View on Discogs'}</a>
     </div>`;
 }
@@ -287,6 +291,7 @@ function closeSheet() {
 }
 sheet.addEventListener('click', (e) => {
   if (!e.target.closest('[data-close]')) return;
+  if (!/^#\/(r\/|add|lab)/.test(location.hash)) return closeSheet();
   if (state.openedInApp) { state.openedInApp = false; history.back(); } else location.replace(tabHash());
 });
 
@@ -304,7 +309,7 @@ document.addEventListener('click', (e) => {
 });
 
 const rerenderTab = () => { const t = state.tab; state.tab = null; showTab(t); };
-const tabHash = () => ({ shelf: '#/', wishlist: '#/wishlist', stats: '#/stats' }[state.tab || 'shelf']);
+const tabHash = () => (state.tab?.startsWith('list:') ? `#/list/${state.tab.slice(5)}` : { shelf: '#/', wishlist: '#/wishlist', stats: '#/stats', lists: '#/lists' }[state.tab || 'shelf']);
 function route() {
   const h = location.hash || '#/';
   if (h.startsWith('#/r/')) {
@@ -317,19 +322,23 @@ function route() {
     return openAdd(new URLSearchParams(h.split('?')[1] || ''));
   }
   closeSheet();
-  showTab(h === '#/wishlist' ? 'wishlist' : h === '#/stats' ? 'stats' : 'shelf');
+  if (h.startsWith('#/list/')) return showTab('list:' + decodeURIComponent(h.slice(7)));
+  showTab(h === '#/wishlist' ? 'wishlist' : h === '#/stats' ? 'stats' : h === '#/lists' ? 'lists' : 'shelf');
 }
 function showTab(tab) {
-  document.querySelectorAll('.tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === tab));
+  document.querySelectorAll('.tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === tab.split(':')[0].replace(/^list$/, 'lists')));
   if (state.tab === tab) return;
   const prev = state.tab;
   state.tab = tab;
-  ({ shelf: renderShelf, wishlist: renderWishlist, stats: renderStats })[tab]();
+  if (tab.startsWith('list:')) renderListPage(tab.slice(5));
+  else ({ shelf: renderShelf, wishlist: renderWishlist, stats: renderStats, lists: renderLists })[tab]();
   if (prev) window.scrollTo(0, 0);
 }
 
 import { labButton, fab, openLab, openAdd, toast, setup } from './add.js';
+import { renderLists, renderListPage, listsFor, setupLists } from './lists.js';
 setup({ state, $, esc, money, cover, placeholder, sections, showSheet, closeSheet, reindex, rerenderTab, openSheet, tabHash, SECTION_ORDER });
+setupLists({ state, $, esc, cover, labButton, toast, showSheet, closeSheet, rerenderTab, openSheet });
 
 await load();
 addEventListener('hashchange', route);
