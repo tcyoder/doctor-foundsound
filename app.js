@@ -202,7 +202,7 @@ function renderRecord(r) {
       <div class="a">${esc(r.artist)}</div>
       <div class="pills">
         <span class="pill">${esc(fmtShort(r))}</span>${r.year ? `<span class="pill">${r.year}</span>` : ''}<span class="pill">${esc(r.wish ? 'Wish list' : r.section)}</span>
-        ${r.copies > 1 && !r.wish ? `<span class="pill warn">Listed ${r.copies}× — check your shelf</span>` : ''}${r.wish && r.anyPressing ? '<span class="pill">Any pressing</span>' : ''}${r.wish && (state.owned.has(r.releaseId) || (r.masterId && state.ownedMasters.has(r.masterId))) ? '<span class="pill warn">You own a copy</span>' : ''}
+        ${r.copies > 1 && !r.wish ? `<span class="pill">${r.copies} copies</span>` : ''}${r.wish && r.anyPressing ? '<span class="pill">Any pressing</span>' : ''}${r.wish && (state.owned.has(r.releaseId) || (r.masterId && state.ownedMasters.has(r.masterId))) ? '<span class="pill warn">You own a copy</span>' : ''}
       </div>
     </div>
     <div class="value">
