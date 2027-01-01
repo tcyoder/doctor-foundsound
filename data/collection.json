@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:45:08.171Z",
+ "updated": "2027-01-01T17:36:57.722Z",
  "records": [
   {
    "id": "d528627-1",
@@ -114,8 +114,8 @@
      "d": "5:28"
     }
    ],
-   "have": 29478,
-   "want": 5466,
+   "have": 29629,
+   "want": 5479,
    "discogsUrl": "https://www.discogs.com/release/528627-John-Williams-4London-Symphony-Orchestra-Star-Wars",
    "forSale": 125,
    "enriched": true,
@@ -123,7 +123,7 @@
     "value": 194.97,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -169,13 +169,13 @@
    "have": 18,
    "want": 2,
    "discogsUrl": "https://www.discogs.com/release/6963081-Gary-Wright-Stand-For-Our-Rights",
-   "forSale": 12,
+   "forSale": 11,
    "enriched": true,
    "price": {
     "value": 4.59,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -228,7 +228,7 @@
     "value": 3.06,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -313,8 +313,8 @@
      "d": "3:24"
     }
    ],
-   "have": 987,
-   "want": 47,
+   "have": 993,
+   "want": 48,
    "discogsUrl": "https://www.discogs.com/release/4922693-Herb-Alpert-The-Tijuana-Brass-Christmas-Album",
    "forSale": 4,
    "enriched": true,
@@ -322,7 +322,7 @@
     "value": 3.39,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -385,16 +385,16 @@
      "d": "6:12"
     }
    ],
-   "have": 2770,
-   "want": 304,
+   "have": 2778,
+   "want": 306,
    "discogsUrl": "https://www.discogs.com/release/116405-The-Human-League-Fascination",
-   "forSale": 54,
+   "forSale": 47,
    "enriched": true,
    "price": {
     "value": 21.24,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -497,16 +497,16 @@
      "d": "14:15"
     }
    ],
-   "have": 2812,
+   "have": 2815,
    "want": 116,
    "discogsUrl": "https://www.discogs.com/release/9986044-Peter-Frampton-Frampton-Comes-Alive",
-   "forSale": 23,
+   "forSale": 22,
    "enriched": true,
    "price": {
     "value": 8.95,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -610,7 +610,7 @@
     "value": 7.33,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -690,16 +690,16 @@
      "d": "3:40"
     }
    ],
-   "have": 5900,
-   "want": 1020,
+   "have": 5924,
+   "want": 1022,
    "discogsUrl": "https://www.discogs.com/release/248712-The-Brothers-Johnson-Look-Out-For-1",
    "forSale": 48,
    "enriched": true,
    "price": {
-    "value": 10.54,
+    "value": 22.9,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -763,16 +763,16 @@
      "d": "6:34"
     }
    ],
-   "have": 10401,
-   "want": 474,
+   "have": 10459,
+   "want": 477,
    "discogsUrl": "https://www.discogs.com/release/948203-Chuck-Mangione-Feels-So-Good",
-   "forSale": 62,
+   "forSale": 61,
    "enriched": true,
    "price": {
     "value": 32.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -851,16 +851,16 @@
      "d": "4:00"
     }
    ],
-   "have": 1644,
+   "have": 1652,
    "want": 17,
    "discogsUrl": "https://www.discogs.com/release/1553284-Pablo-Cruise-Worlds-Away",
-   "forSale": 58,
+   "forSale": 56,
    "enriched": true,
    "price": {
     "value": 16.22,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -974,7 +974,7 @@
      "d": "2:35"
     }
    ],
-   "have": 361,
+   "have": 364,
    "want": 105,
    "discogsUrl": "https://www.discogs.com/release/12767489-Carpenters-Christmas-Portrait",
    "forSale": 2,
@@ -983,7 +983,7 @@
     "value": 37.91,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -1046,16 +1046,16 @@
      "d": "7:14"
     }
    ],
-   "have": 667,
+   "have": 668,
    "want": 20,
    "discogsUrl": "https://www.discogs.com/release/5498297-Chuck-Mangione-Fun-And-Games",
-   "forSale": 53,
+   "forSale": 55,
    "enriched": true,
    "price": {
     "value": 3.63,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -1150,16 +1150,16 @@
      "d": "4:34"
     }
    ],
-   "have": 21046,
-   "want": 618,
+   "have": 21195,
+   "want": 621,
    "discogsUrl": "https://www.discogs.com/release/611451-Carpenters-The-Singles-1969-1973",
-   "forSale": 156,
+   "forSale": 153,
    "enriched": true,
    "price": {
     "value": 28.6,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -1248,16 +1248,16 @@
      "d": "3:35"
     }
    ],
-   "have": 1911,
-   "want": 87,
+   "have": 1917,
+   "want": 85,
    "discogsUrl": "https://www.discogs.com/release/706694-Jimmy-Buffett-A-White-Sport-Coat-And-A-Pink-Crustacean",
-   "forSale": 34,
+   "forSale": 36,
    "enriched": true,
    "price": {
-    "value": 32.49,
+    "value": 6.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -1335,8 +1335,8 @@
      "d": "4:00"
     }
    ],
-   "have": 4274,
-   "want": 190,
+   "have": 4306,
+   "want": 193,
    "discogsUrl": "https://www.discogs.com/release/6609156-Jimmy-Buffett-Son-Of-A-Son-Of-A-Sailor",
    "forSale": 42,
    "enriched": true,
@@ -1344,7 +1344,7 @@
     "value": 15.29,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -1427,16 +1427,16 @@
      "d": "3:14"
     }
    ],
-   "have": 6273,
-   "want": 220,
+   "have": 6313,
+   "want": 222,
    "discogsUrl": "https://www.discogs.com/release/578056-Jimmy-Buffett-Changes-In-Latitudes-Changes-In-Attitudes",
-   "forSale": 50,
+   "forSale": 48,
    "enriched": true,
    "price": {
     "value": 35.14,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -1520,16 +1520,16 @@
      "d": "3:07"
     }
    ],
-   "have": 2661,
-   "want": 124,
+   "have": 2677,
+   "want": 123,
    "discogsUrl": "https://www.discogs.com/release/1297706-Jimmy-Buffett-Havaña-Daydreamin",
-   "forSale": 53,
+   "forSale": 54,
    "enriched": true,
    "price": {
     "value": 23.39,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -1622,16 +1622,16 @@
      "d": "2:40"
     }
    ],
-   "have": 7025,
-   "want": 1023,
+   "have": 7061,
+   "want": 1036,
    "discogsUrl": "https://www.discogs.com/release/7435538-Jim-Croce-You-Dont-Mess-Around-With-Jim",
-   "forSale": 8,
+   "forSale": 7,
    "enriched": true,
    "price": {
     "value": 14.71,
     "currency": "USD",
     "basis": "Suggested · G+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -1845,8 +1845,8 @@
      "d": "0:49"
     }
    ],
-   "have": 2186,
-   "want": 91,
+   "have": 2189,
+   "want": 90,
    "discogsUrl": "https://www.discogs.com/release/6609141-Jimmy-Buffett-You-Had-To-Be-There-Recorded-Live",
    "forSale": 25,
    "enriched": true,
@@ -1854,7 +1854,7 @@
     "value": 48.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -1962,7 +1962,7 @@
     "value": 17.93,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -2062,16 +2062,16 @@
      "d": ""
     }
    ],
-   "have": 115,
+   "have": 116,
    "want": 18,
    "discogsUrl": "https://www.discogs.com/release/2093135-SSM-SSM",
-   "forSale": 30,
+   "forSale": 18,
    "enriched": true,
    "price": {
     "value": 11.96,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -2150,7 +2150,7 @@
     "value": 21.45,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -2243,8 +2243,8 @@
      "d": "5:27"
     }
    ],
-   "have": 328,
-   "want": 32,
+   "have": 330,
+   "want": 34,
    "discogsUrl": "https://www.discogs.com/release/14396223-Mannheim-Steamroller-Christmas-35th-Anniversary",
    "forSale": 0,
    "enriched": true,
@@ -2252,7 +2252,7 @@
     "value": 22.42,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -2378,7 +2378,7 @@
     }
    ],
    "have": 680,
-   "want": 602,
+   "want": 605,
    "discogsUrl": "https://www.discogs.com/release/10865121-Ben-Folds-SupersunnyspeedgraphicLP",
    "forSale": 4,
    "enriched": true,
@@ -2386,7 +2386,7 @@
     "value": 116.35,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -2479,16 +2479,16 @@
      "d": "3:09"
     }
    ],
-   "have": 5701,
-   "want": 870,
+   "have": 5723,
+   "want": 873,
    "discogsUrl": "https://www.discogs.com/release/4786344-The-Beatles-Let-It-Be",
-   "forSale": 96,
+   "forSale": 92,
    "enriched": true,
    "price": {
     "value": 36.32,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -2662,16 +2662,16 @@
      "d": "3:40"
     }
    ],
-   "have": 3362,
-   "want": 376,
+   "have": 3365,
+   "want": 379,
    "discogsUrl": "https://www.discogs.com/release/8165576-The-Beatles-1967-1970",
-   "forSale": 28,
+   "forSale": 29,
    "enriched": true,
    "price": {
     "value": 22.94,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -2745,8 +2745,8 @@
      "d": "4:21"
     }
    ],
-   "have": 8604,
-   "want": 485,
+   "have": 8652,
+   "want": 486,
    "discogsUrl": "https://www.discogs.com/release/1643673-Paul-McCartney-Wings-Red-Rose-Speedway",
    "forSale": 159,
    "enriched": true,
@@ -2754,7 +2754,7 @@
     "value": 45.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -2843,8 +2843,8 @@
      "d": "3:40"
     }
    ],
-   "have": 11240,
-   "want": 541,
+   "have": 11304,
+   "want": 546,
    "discogsUrl": "https://www.discogs.com/release/1712186-George-Harrison-Living-In-The-Material-World",
    "forSale": 148,
    "enriched": true,
@@ -2852,7 +2852,7 @@
     "value": 14.52,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -2928,16 +2928,16 @@
      "d": "4:44"
     }
    ],
-   "have": 1805,
+   "have": 1811,
    "want": 151,
    "discogsUrl": "https://www.discogs.com/release/8342930-George-Harrison-Dark-Horse",
-   "forSale": 49,
+   "forSale": 46,
    "enriched": true,
    "price": {
     "value": 42.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -3020,16 +3020,16 @@
      "d": "5:30"
     }
    ],
-   "have": 29417,
-   "want": 2476,
+   "have": 29613,
+   "want": 2492,
    "discogsUrl": "https://www.discogs.com/release/471170-Paul-McCartney-Wings-Band-On-The-Run",
-   "forSale": 140,
+   "forSale": 133,
    "enriched": true,
    "price": {
     "value": 80.29,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -3148,16 +3148,16 @@
      "d": "0:23"
     }
    ],
-   "have": 780,
-   "want": 965,
+   "have": 781,
+   "want": 973,
    "discogsUrl": "https://www.discogs.com/release/13403219-The-Beatles-Abbey-Road",
-   "forSale": 11,
+   "forSale": 10,
    "enriched": true,
    "price": {
     "value": 123.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -3305,16 +3305,16 @@
      "d": ""
     }
    ],
-   "have": 12377,
-   "want": 6367,
+   "have": 12429,
+   "want": 6385,
    "discogsUrl": "https://www.discogs.com/release/516882-George-Harrison-All-Things-Must-Pass",
-   "forSale": 39,
+   "forSale": 32,
    "enriched": true,
    "price": {
-    "value": 233.33,
+    "value": 230.38,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -3462,16 +3462,16 @@
      "d": ""
     }
    ],
-   "have": 12377,
-   "want": 6367,
+   "have": 12429,
+   "want": 6385,
    "discogsUrl": "https://www.discogs.com/release/516882-George-Harrison-All-Things-Must-Pass",
-   "forSale": 39,
+   "forSale": 32,
    "enriched": true,
    "price": {
-    "value": 233.33,
+    "value": 230.38,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -3609,16 +3609,16 @@
      "d": "4:14"
     }
    ],
-   "have": 3186,
-   "want": 286,
+   "have": 3211,
+   "want": 290,
    "discogsUrl": "https://www.discogs.com/release/9001026-Various-The-Concert-For-Bangladesh",
-   "forSale": 30,
+   "forSale": 31,
    "enriched": true,
    "price": {
-    "value": 103.72,
+    "value": 102.63,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -3701,16 +3701,16 @@
      "d": "5:45"
     }
    ],
-   "have": 5251,
-   "want": 294,
+   "have": 5280,
+   "want": 295,
    "discogsUrl": "https://www.discogs.com/release/1529774-George-Harrison-Extra-Texture-Read-All-About-It",
-   "forSale": 124,
+   "forSale": 125,
    "enriched": true,
    "price": {
-    "value": 26.28,
+    "value": 26,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -3809,16 +3809,16 @@
      "d": "4:11"
     }
    ],
-   "have": 12521,
-   "want": 567,
+   "have": 12610,
+   "want": 569,
    "discogsUrl": "https://www.discogs.com/release/1873652-McCartney-McCartney",
-   "forSale": 132,
+   "forSale": 131,
    "enriched": true,
    "price": {
     "value": 45.87,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -3901,16 +3901,16 @@
      "d": "2:55"
     }
    ],
-   "have": 7751,
-   "want": 371,
+   "have": 7788,
+   "want": 372,
    "discogsUrl": "https://www.discogs.com/release/3517183-The-Beatles-Hey-Jude-The-Beatles-Again",
-   "forSale": 34,
+   "forSale": 33,
    "enriched": true,
    "price": {
     "value": 130,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -3993,16 +3993,16 @@
      "d": "4:35"
     }
    ],
-   "have": 8472,
-   "want": 449,
+   "have": 8479,
+   "want": 451,
    "discogsUrl": "https://www.discogs.com/release/8135346-Eagles-Their-Greatest-Hits-1971-1975",
-   "forSale": 36,
+   "forSale": 34,
    "enriched": true,
    "price": {
     "value": 10.71,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -4083,16 +4083,16 @@
      "d": "7:25"
     }
    ],
-   "have": 42664,
-   "want": 9541,
+   "have": 43062,
+   "want": 9633,
    "discogsUrl": "https://www.discogs.com/release/1934367-Eagles-Hotel-California",
-   "forSale": 100,
+   "forSale": 97,
    "enriched": true,
    "price": {
     "value": 520,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -4213,13 +4213,13 @@
    "have": 238,
    "want": 34,
    "discogsUrl": "https://www.discogs.com/release/14208629-Eric-Clapton-History-Of-Eric-Clapton",
-   "forSale": 12,
+   "forSale": 11,
    "enriched": true,
    "price": {
     "value": 13,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -4262,16 +4262,16 @@
      "d": "4:17"
     }
    ],
-   "have": 361,
+   "have": 363,
    "want": 59,
    "discogsUrl": "https://www.discogs.com/release/5864190-Crosby-Stills-Nash-Suite-Judy-Blue-Eyes-Long-Time-Gone",
-   "forSale": 39,
+   "forSale": 40,
    "enriched": true,
    "price": {
-    "value": 7.89,
+    "value": 7.79,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -4323,7 +4323,7 @@
     "value": 2.92,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -4401,16 +4401,16 @@
      "d": "8:54"
     }
    ],
-   "have": 3931,
-   "want": 143,
+   "have": 3947,
+   "want": 144,
    "discogsUrl": "https://www.discogs.com/release/1061119-Emerson-Lake-Palmer-The-Best-Of-Emerson-Lake-Palmer",
-   "forSale": 62,
+   "forSale": 65,
    "enriched": true,
    "price": {
-    "value": 12.5,
+    "value": 12.34,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -4529,16 +4529,16 @@
      "d": "2:16"
     }
    ],
-   "have": 3026,
-   "want": 264,
+   "have": 3051,
+   "want": 267,
    "discogsUrl": "https://www.discogs.com/release/3372538-Crosby-Stills-Nash-Young-4-Way-Street",
-   "forSale": 105,
+   "forSale": 104,
    "enriched": true,
    "price": {
     "value": 28.29,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -4617,16 +4617,16 @@
      "d": "2:20"
     }
    ],
-   "have": 39801,
-   "want": 4846,
+   "have": 40055,
+   "want": 4858,
    "discogsUrl": "https://www.discogs.com/release/1132195-Crosby-Stills-Nash-Young-Déjà-Vu",
-   "forSale": 175,
+   "forSale": 174,
    "enriched": true,
    "price": {
-    "value": 37.36,
+    "value": 15.29,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -4710,7 +4710,7 @@
      "d": "4:17"
     }
    ],
-   "have": 2599,
+   "have": 2605,
    "want": 119,
    "discogsUrl": "https://www.discogs.com/release/2810337-Stephen-Stills-Stephen-Stills",
    "forSale": 35,
@@ -4719,7 +4719,7 @@
     "value": 25.94,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -4792,16 +4792,16 @@
      "d": "7:08"
     }
    ],
-   "have": 908,
-   "want": 957,
+   "have": 910,
+   "want": 962,
    "discogsUrl": "https://www.discogs.com/release/4546469-Led-Zeppelin-Untitled",
-   "forSale": 17,
+   "forSale": 16,
    "enriched": true,
    "price": {
     "value": 27.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -4897,16 +4897,16 @@
      "d": "3:40"
     }
    ],
-   "have": 1830,
-   "want": 1078,
+   "have": 1837,
+   "want": 1083,
    "discogsUrl": "https://www.discogs.com/release/3454564-Ray-Charles-The-Genius-Of-Ray-Charles",
-   "forSale": 2,
+   "forSale": 3,
    "enriched": true,
    "price": {
     "value": 22.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -4990,16 +4990,16 @@
      "d": "5:15"
     }
    ],
-   "have": 9349,
+   "have": 9368,
    "want": 980,
    "discogsUrl": "https://www.discogs.com/release/7027437-Crosby-Stills-Nash-Crosby-Stills-Nash",
-   "forSale": 90,
+   "forSale": 85,
    "enriched": true,
    "price": {
     "value": 67.94,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -5102,8 +5102,8 @@
      "d": ""
     }
    ],
-   "have": 845,
-   "want": 127,
+   "have": 854,
+   "want": 128,
    "discogsUrl": "https://www.discogs.com/release/19413205-My-Morning-Jacket-Evil-Urges",
    "forSale": 24,
    "enriched": true,
@@ -5111,7 +5111,7 @@
     "value": 25.34,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -5204,8 +5204,8 @@
      "d": ""
     }
    ],
-   "have": 2966,
-   "want": 197,
+   "have": 2977,
+   "want": 200,
    "discogsUrl": "https://www.discogs.com/release/19240975-My-Morning-Jacket-It-Still-Moves",
    "forSale": 15,
    "enriched": true,
@@ -5213,7 +5213,7 @@
     "value": 24.96,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -5307,16 +5307,16 @@
      "d": "2:48"
     }
    ],
-   "have": 433,
-   "want": 46,
+   "have": 434,
+   "want": 48,
    "discogsUrl": "https://www.discogs.com/release/2066198-The-Happenings-The-Happenings",
-   "forSale": 42,
+   "forSale": 41,
    "enriched": true,
    "price": {
     "value": 11.47,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -5412,13 +5412,13 @@
    "have": 95,
    "want": 12,
    "discogsUrl": "https://www.discogs.com/release/7132219-The-Happenings-The-Tokens-Back-To-Back",
-   "forSale": 38,
+   "forSale": 37,
    "enriched": true,
    "price": {
-    "value": 10.37,
+    "value": 10.26,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -5526,16 +5526,16 @@
      "d": "3:30"
     }
    ],
-   "have": 3413,
+   "have": 3417,
    "want": 384,
    "discogsUrl": "https://www.discogs.com/release/2624384-The-Cramps-Stay-Sick",
-   "forSale": 27,
+   "forSale": 19,
    "enriched": true,
    "price": {
-    "value": 23.51,
+    "value": 21.13,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -5634,16 +5634,16 @@
      "d": "3:33"
     }
    ],
-   "have": 613,
-   "want": 341,
+   "have": 614,
+   "want": 343,
    "discogsUrl": "https://www.discogs.com/release/12741038-Bacao-Rhythm-Steel-Band-55",
-   "forSale": 31,
+   "forSale": 33,
    "enriched": true,
    "price": {
-    "value": 18.67,
+    "value": 18.47,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -5742,15 +5742,15 @@
     }
    ],
    "have": 164,
-   "want": 178,
+   "want": 179,
    "discogsUrl": "https://www.discogs.com/release/12520301-The-Bacao-Rhythm-Steel-Band-The-Serpents-Mouth",
    "forSale": 5,
    "enriched": true,
    "price": {
-    "value": 29.16,
+    "value": 28.79,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -5848,16 +5848,16 @@
      "d": ""
     }
    ],
-   "have": 588,
-   "want": 143,
+   "have": 590,
+   "want": 144,
    "discogsUrl": "https://www.discogs.com/release/19451047-The-Bacao-Rhythm-Steel-Band-Expansions",
-   "forSale": 76,
+   "forSale": 63,
    "enriched": true,
    "price": {
     "value": 21.45,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -5975,8 +5975,8 @@
      "d": ""
     }
    ],
-   "have": 6427,
-   "want": 459,
+   "have": 6463,
+   "want": 463,
    "discogsUrl": "https://www.discogs.com/release/1680530-Various-Mary-Poppins-Original-Cast-Sound-Track",
    "forSale": 16,
    "enriched": true,
@@ -5984,7 +5984,7 @@
     "value": 18.15,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -6122,7 +6122,7 @@
     "value": 26,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -6204,7 +6204,7 @@
     }
    ],
    "have": 59,
-   "want": 25,
+   "want": 24,
    "discogsUrl": "https://www.discogs.com/release/6927913-John-Krautner-Fun-With-Gum-Vol-1",
    "forSale": 1,
    "enriched": true,
@@ -6212,7 +6212,7 @@
     "value": 19.55,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -6347,15 +6347,15 @@
     }
    ],
    "have": 182,
-   "want": 95,
+   "want": 96,
    "discogsUrl": "https://www.discogs.com/release/4245142-The-Go-Fiesta",
-   "forSale": 5,
+   "forSale": 4,
    "enriched": true,
    "price": {
     "value": 34,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -6439,7 +6439,7 @@
     }
    ],
    "have": 28,
-   "want": 106,
+   "want": 105,
    "discogsUrl": "https://www.discogs.com/release/4879941-Conspiracy-Of-Owls-Conspiracy-Of-Owls",
    "forSale": 1,
    "enriched": true,
@@ -6447,7 +6447,7 @@
     "value": 117,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -6538,10 +6538,10 @@
    "forSale": 9,
    "enriched": true,
    "price": {
-    "value": 8.64,
+    "value": 8.55,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -6634,16 +6634,16 @@
      "d": "3:35"
     }
    ],
-   "have": 679,
-   "want": 49,
+   "have": 685,
+   "want": 50,
    "discogsUrl": "https://www.discogs.com/release/1045234-The-Dells-The-Dells-Greatest-Hits",
-   "forSale": 37,
+   "forSale": 36,
    "enriched": true,
    "price": {
     "value": 18.85,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -6727,7 +6727,7 @@
      "d": "2:26"
     }
    ],
-   "have": 29,
+   "have": 31,
    "want": 33,
    "discogsUrl": "https://www.discogs.com/release/11222606-The-Ramsey-Lewis-Trio-More-Sounds-Of-Christmas",
    "forSale": 1,
@@ -6736,7 +6736,7 @@
     "value": 10.71,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -6803,15 +6803,15 @@
     }
    ],
    "have": 318,
-   "want": 800,
+   "want": 804,
    "discogsUrl": "https://www.discogs.com/release/1062571-Concept-Neuf-Concept-Neuf",
    "forSale": 16,
    "enriched": true,
    "price": {
-    "value": 35.74,
+    "value": 35.37,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -7042,13 +7042,13 @@
    "have": 79,
    "want": 2,
    "discogsUrl": "https://www.discogs.com/release/3011665-The-Rhinelanders-39-All-Time-German-Favorites",
-   "forSale": 5,
+   "forSale": 6,
    "enriched": true,
    "price": {
     "value": 2.11,
     "currency": "USD",
     "basis": "Suggested · G",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -7143,7 +7143,7 @@
      "d": "2:33"
     }
    ],
-   "have": 364,
+   "have": 365,
    "want": 63,
    "discogsUrl": "https://www.discogs.com/release/1631538-Santo-Johnny-Come-On-In",
    "forSale": 23,
@@ -7152,7 +7152,7 @@
     "value": 9.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -7195,7 +7195,7 @@
      "d": "3:37"
     }
    ],
-   "have": 256,
+   "have": 257,
    "want": 28,
    "discogsUrl": "https://www.discogs.com/release/6392016-Sweet-Fox-On-The-Run",
    "forSale": 29,
@@ -7204,7 +7204,7 @@
     "value": 1.3,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -7288,16 +7288,16 @@
      "d": ""
     }
    ],
-   "have": 4741,
-   "want": 610,
+   "have": 4756,
+   "want": 613,
    "discogsUrl": "https://www.discogs.com/release/6963762-My-Morning-Jacket-The-Waterfall",
-   "forSale": 26,
+   "forSale": 29,
    "enriched": true,
    "price": {
     "value": 29.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -7481,16 +7481,16 @@
      "d": "3:14"
     }
    ],
-   "have": 3551,
-   "want": 1315,
+   "have": 3556,
+   "want": 1317,
    "discogsUrl": "https://www.discogs.com/release/2082571-The-Beatles-The-Beatles",
-   "forSale": 46,
+   "forSale": 44,
    "enriched": true,
    "price": {
     "value": 97.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -7574,16 +7574,16 @@
      "d": "2:59"
     }
    ],
-   "have": 427,
-   "want": 71,
+   "have": 429,
+   "want": 70,
    "discogsUrl": "https://www.discogs.com/release/3154686-Frank-Sinatra-The-Night-We-Called-It-A-Day",
-   "forSale": 17,
+   "forSale": 16,
    "enriched": true,
    "price": {
     "value": 12.05,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -7666,7 +7666,7 @@
      "d": "3:24"
     }
    ],
-   "have": 494,
+   "have": 498,
    "want": 9,
    "discogsUrl": "https://www.discogs.com/release/4643637-Nat-King-Cole-Nat-King-Coles-Greatest",
    "forSale": 17,
@@ -7675,7 +7675,7 @@
     "value": 3.9,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -7841,16 +7841,16 @@
      "d": ""
     }
    ],
-   "have": 14489,
+   "have": 14511,
    "want": 718,
    "discogsUrl": "https://www.discogs.com/release/9632340-The-Beatles-1962-1966",
-   "forSale": 36,
+   "forSale": 37,
    "enriched": true,
    "price": {
     "value": 29.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -7944,7 +7944,7 @@
     "value": 1,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -8037,16 +8037,16 @@
      "d": "4:19"
     }
    ],
-   "have": 6194,
-   "want": 251,
+   "have": 6239,
+   "want": 254,
    "discogsUrl": "https://www.discogs.com/release/10919257-Steve-Miller-Band-Fly-Like-An-Eagle",
-   "forSale": 45,
+   "forSale": 47,
    "enriched": true,
    "price": {
     "value": 24.47,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -8125,16 +8125,16 @@
      "d": "2:56"
     }
    ],
-   "have": 2679,
-   "want": 198,
+   "have": 2684,
+   "want": 202,
    "discogsUrl": "https://www.discogs.com/release/3950976-Bob-Seger-And-The-Silver-Bullet-Band-Night-Moves",
-   "forSale": 33,
+   "forSale": 34,
    "enriched": true,
    "price": {
     "value": 37.69,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -8233,16 +8233,16 @@
      "d": "4:18"
     }
    ],
-   "have": 6040,
+   "have": 6068,
    "want": 223,
    "discogsUrl": "https://www.discogs.com/release/1840295-George-Harrison-The-Best-Of-George-Harrison",
-   "forSale": 52,
+   "forSale": 51,
    "enriched": true,
    "price": {
     "value": 19.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -8376,16 +8376,16 @@
      "d": "2:05"
     }
    ],
-   "have": 25113,
-   "want": 879,
+   "have": 25258,
+   "want": 886,
    "discogsUrl": "https://www.discogs.com/release/4814695-The-Beach-Boys-Endless-Summer",
-   "forSale": 94,
+   "forSale": 92,
    "enriched": true,
    "price": {
     "value": 51.35,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -8485,16 +8485,16 @@
      "d": "2:53"
     }
    ],
-   "have": 1459,
-   "want": 232,
+   "have": 1465,
+   "want": 231,
    "discogsUrl": "https://www.discogs.com/release/2276104-The-Beach-Boys-Beach-Boys-Party",
-   "forSale": 49,
+   "forSale": 48,
    "enriched": true,
    "price": {
     "value": 49.67,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -8587,16 +8587,16 @@
      "d": "2:21"
     }
    ],
-   "have": 2302,
-   "want": 965,
+   "have": 2308,
+   "want": 968,
    "discogsUrl": "https://www.discogs.com/release/6906107-The-Beatles-Rubber-Soul",
-   "forSale": 22,
+   "forSale": 23,
    "enriched": true,
    "price": {
     "value": 75.71,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -8702,8 +8702,8 @@
      "d": "2:07"
     }
    ],
-   "have": 1671,
-   "want": 150,
+   "have": 1687,
+   "want": 151,
    "discogsUrl": "https://www.discogs.com/release/1624766-Nat-King-Cole-The-Christmas-Song",
    "forSale": 5,
    "enriched": true,
@@ -8711,7 +8711,7 @@
     "value": 30.58,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -8801,16 +8801,16 @@
      "d": "3:00"
     }
    ],
-   "have": 4157,
-   "want": 1225,
+   "have": 4170,
+   "want": 1228,
    "discogsUrl": "https://www.discogs.com/release/379275-The-Beatles-Revolver",
-   "forSale": 22,
+   "forSale": 21,
    "enriched": true,
    "price": {
     "value": 42.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -8893,16 +8893,16 @@
      "d": "2:43"
     }
    ],
-   "have": 283,
-   "want": 10,
+   "have": 284,
+   "want": 11,
    "discogsUrl": "https://www.discogs.com/release/1367680-Lettermen-Make-A-Time-For-Lovin",
-   "forSale": 47,
+   "forSale": 46,
    "enriched": true,
    "price": {
     "value": 6.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -8995,16 +8995,16 @@
      "d": "1:55"
     }
    ],
-   "have": 600,
-   "want": 13,
+   "have": 602,
+   "want": 14,
    "discogsUrl": "https://www.discogs.com/release/2925562-The-Lettermen-A-Song-For-Young-Love",
    "forSale": 38,
    "enriched": true,
    "price": {
-    "value": 8.81,
+    "value": 8.7,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -9099,16 +9099,16 @@
      "d": ""
     }
    ],
-   "have": 5491,
-   "want": 1255,
+   "have": 5511,
+   "want": 1262,
    "discogsUrl": "https://www.discogs.com/release/869037-The-Beach-Boys-The-Beach-Boys-Today",
-   "forSale": 18,
+   "forSale": 16,
    "enriched": true,
    "price": {
     "value": 169.89,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -9197,15 +9197,15 @@
     }
    ],
    "have": 443,
-   "want": 19,
+   "want": 21,
    "discogsUrl": "https://www.discogs.com/release/3150916-Peter-And-Gordon-The-Best-Of-Peter-And-Gordon",
-   "forSale": 24,
+   "forSale": 23,
    "enriched": true,
    "price": {
     "value": 11.7,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -9298,8 +9298,8 @@
      "d": "2:03"
     }
    ],
-   "have": 1692,
-   "want": 415,
+   "have": 1691,
+   "want": 418,
    "discogsUrl": "https://www.discogs.com/release/3318900-The-Beatles-Meet-The-Beatles",
    "forSale": 17,
    "enriched": true,
@@ -9307,7 +9307,7 @@
     "value": 61.17,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -9407,16 +9407,16 @@
      "d": "5:03"
     }
    ],
-   "have": 5459,
-   "want": 1501,
+   "have": 5489,
+   "want": 1499,
    "discogsUrl": "https://www.discogs.com/release/3352585-The-Beatles-Sgt-Peppers-Lonely-Hearts-Club-Band",
-   "forSale": 62,
+   "forSale": 60,
    "enriched": true,
    "price": {
     "value": 122.35,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -9462,16 +9462,16 @@
      "d": "3:50"
     }
    ],
-   "have": 1356,
+   "have": 1359,
    "want": 114,
    "discogsUrl": "https://www.discogs.com/release/577291-Thomas-Dolby-She-Blinded-Me-With-Science-Flying-North",
-   "forSale": 70,
+   "forSale": 71,
    "enriched": true,
    "price": {
     "value": 5.2,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -9559,16 +9559,16 @@
      "d": "2:43"
     }
    ],
-   "have": 1207,
+   "have": 1212,
    "want": 50,
    "discogsUrl": "https://www.discogs.com/release/4716963-Various-Popular-Christmas-Classics",
-   "forSale": 7,
+   "forSale": 8,
    "enriched": true,
    "price": {
     "value": 19.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -9657,7 +9657,7 @@
      "d": "3:25"
     }
    ],
-   "have": 431,
+   "have": 433,
    "want": 8,
    "discogsUrl": "https://www.discogs.com/release/3342064-Various-The-Souths-Greatest-Hits",
    "forSale": 13,
@@ -9666,7 +9666,7 @@
     "value": 11.43,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -9800,16 +9800,16 @@
      "d": ""
     }
    ],
-   "have": 2830,
+   "have": 2841,
    "want": 509,
    "discogsUrl": "https://www.discogs.com/release/15796609-The-Misfits-Collection-II",
-   "forSale": 52,
+   "forSale": 49,
    "enriched": true,
    "price": {
-    "value": 36.61,
+    "value": 36.23,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -9927,16 +9927,16 @@
      "d": ""
     }
    ],
-   "have": 3288,
-   "want": 630,
+   "have": 3325,
+   "want": 635,
    "discogsUrl": "https://www.discogs.com/release/16093128-The-Misfits-Static-Age",
-   "forSale": 23,
+   "forSale": 24,
    "enriched": true,
    "price": {
     "value": 30.56,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -9979,16 +9979,16 @@
      "d": "3:38"
     }
    ],
-   "have": 716,
+   "have": 718,
    "want": 211,
    "discogsUrl": "https://www.discogs.com/release/1893351-Parliament-Tear-The-Roof-Off-The-Sucker-Give-Up-The-Funk",
-   "forSale": 42,
+   "forSale": 40,
    "enriched": true,
    "price": {
     "value": 11.47,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -10082,15 +10082,15 @@
     }
    ],
    "have": 291,
-   "want": 207,
+   "want": 208,
    "discogsUrl": "https://www.discogs.com/release/1244092-The-Go-Howl-On-The-Haunted-Beat-You-Ride",
    "forSale": 4,
    "enriched": true,
    "price": {
-    "value": 36.75,
+    "value": 36.28,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -10184,15 +10184,15 @@
     }
    ],
    "have": 291,
-   "want": 207,
+   "want": 208,
    "discogsUrl": "https://www.discogs.com/release/1244092-The-Go-Howl-On-The-Haunted-Beat-You-Ride",
    "forSale": 4,
    "enriched": true,
    "price": {
-    "value": 28.1,
+    "value": 27.74,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -10249,16 +10249,16 @@
      "d": ""
     }
    ],
-   "have": 319,
-   "want": 332,
+   "have": 320,
+   "want": 333,
    "discogsUrl": "https://www.discogs.com/release/2312367-Fela-RansomeKuti-And-The-Africa-70-With-Ginger-Baker-Live",
    "forSale": 4,
    "enriched": true,
    "price": {
-    "value": 17.29,
+    "value": 17.11,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -10355,16 +10355,16 @@
      "d": "1:49"
     }
    ],
-   "have": 2196,
+   "have": 2200,
    "want": 175,
    "discogsUrl": "https://www.discogs.com/release/72193-Pop-Will-Eat-Itself-Box-Frenzy",
-   "forSale": 58,
+   "forSale": 57,
    "enriched": true,
    "price": {
-    "value": 24.5,
+    "value": 24.19,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -10411,13 +10411,13 @@
    "have": 165,
    "want": 27,
    "discogsUrl": "https://www.discogs.com/release/1548124-Paul-Simon-Kodachrome-Loves-Me-Like-A-Rock",
-   "forSale": 8,
+   "forSale": 7,
    "enriched": true,
    "price": {
     "value": 7.61,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -10464,13 +10464,13 @@
    "have": 130,
    "want": 33,
    "discogsUrl": "https://www.discogs.com/release/5322788-Spiral-Starecase-More-Today-Than-Yesterday",
-   "forSale": 9,
+   "forSale": 11,
    "enriched": true,
    "price": {
-    "value": 15.69,
+    "value": 15.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -10516,13 +10516,13 @@
    "have": 256,
    "want": 11,
    "discogsUrl": "https://www.discogs.com/release/9085156-Chicago-2-Feelin-Stronger-Every-Day",
-   "forSale": 46,
+   "forSale": 47,
    "enriched": true,
    "price": {
     "value": 5.84,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -10606,16 +10606,16 @@
      "d": "6:38"
     }
    ],
-   "have": 8058,
-   "want": 299,
+   "have": 8067,
+   "want": 302,
    "discogsUrl": "https://www.discogs.com/release/1893588-Men-At-Work-Business-As-Usual",
-   "forSale": 25,
+   "forSale": 22,
    "enriched": true,
    "price": {
     "value": 81.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -10709,8 +10709,8 @@
      "d": "3:58"
     }
    ],
-   "have": 2878,
-   "want": 157,
+   "have": 2906,
+   "want": 161,
    "discogsUrl": "https://www.discogs.com/release/2470726-Johnny-Mathis-Merry-Christmas",
    "forSale": 19,
    "enriched": true,
@@ -10718,7 +10718,7 @@
     "value": 11.47,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -10820,16 +10820,16 @@
      "d": ""
     }
    ],
-   "have": 1556,
-   "want": 27,
+   "have": 1573,
+   "want": 26,
    "discogsUrl": "https://www.discogs.com/release/2038612-Mitch-Miller-The-Gang-Christmas-Sing-Along-With-Mitch",
-   "forSale": 99,
+   "forSale": 98,
    "enriched": true,
    "price": {
     "value": 19.12,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -10917,7 +10917,7 @@
     "value": 13.76,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -11013,16 +11013,16 @@
      "d": ""
     }
    ],
-   "have": 1786,
-   "want": 254,
+   "have": 1803,
+   "want": 255,
    "discogsUrl": "https://www.discogs.com/release/9467362-Johnny-Cash-The-Christmas-Spirit",
-   "forSale": 7,
+   "forSale": 8,
    "enriched": true,
    "price": {
     "value": 44.85,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -11111,16 +11111,16 @@
      "d": "1:55"
     }
    ],
-   "have": 482,
-   "want": 21,
+   "have": 487,
+   "want": 22,
    "discogsUrl": "https://www.discogs.com/release/4026314-Percy-Faith-His-Orchestra-And-Chorus-Christmas-IsPercy-Faith-His-Orchestra-And-Chorus",
-   "forSale": 13,
+   "forSale": 12,
    "enriched": true,
    "price": {
-    "value": 13.76,
+    "value": 9.93,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -11211,8 +11211,8 @@
      "d": ""
     }
    ],
-   "have": 758,
-   "want": 234,
+   "have": 760,
+   "want": 235,
    "discogsUrl": "https://www.discogs.com/release/2764273-Spiral-Starecase-More-Today-Than-Yesterday",
    "forSale": 13,
    "enriched": true,
@@ -11220,7 +11220,7 @@
     "value": 38.23,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -11306,13 +11306,13 @@
    "have": 5340,
    "want": 1861,
    "discogsUrl": "https://www.discogs.com/release/11093530-Toto-Toto-IV",
-   "forSale": 23,
+   "forSale": 27,
    "enriched": true,
    "price": {
     "value": 48.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -11388,16 +11388,16 @@
      "d": "6:30"
     }
    ],
-   "have": 17417,
-   "want": 1619,
+   "have": 17481,
+   "want": 1641,
    "discogsUrl": "https://www.discogs.com/release/606718-Wham-Make-It-Big",
-   "forSale": 89,
+   "forSale": 91,
    "enriched": true,
    "price": {
     "value": 22.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -11493,16 +11493,16 @@
      "d": "15:41"
     }
    ],
-   "have": 5685,
-   "want": 528,
+   "have": 5705,
+   "want": 530,
    "discogsUrl": "https://www.discogs.com/release/10803461-Chicago-Transit-Authority-Chicago-Transit-Authority",
-   "forSale": 43,
+   "forSale": 40,
    "enriched": true,
    "price": {
     "value": 91.76,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -11587,16 +11587,16 @@
      "d": "4:44"
     }
    ],
-   "have": 15506,
-   "want": 1885,
+   "have": 15612,
+   "want": 1898,
    "discogsUrl": "https://www.discogs.com/release/1464270-Toto-Toto",
-   "forSale": 77,
+   "forSale": 79,
    "enriched": true,
    "price": {
     "value": 126.9,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -11684,16 +11684,16 @@
      "d": "3:42"
     }
    ],
-   "have": 14163,
+   "have": 14216,
    "want": 1396,
    "discogsUrl": "https://www.discogs.com/release/1247699-Paul-Simon-Paul-Simon",
-   "forSale": 93,
+   "forSale": 90,
    "enriched": true,
    "price": {
     "value": 32.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -11780,16 +11780,16 @@
      "d": "4:16"
     }
    ],
-   "have": 14400,
-   "want": 335,
+   "have": 14487,
+   "want": 339,
    "discogsUrl": "https://www.discogs.com/release/709479-Chicago-2-Chicago-VI",
    "forSale": 256,
    "enriched": true,
    "price": {
-    "value": 13.02,
+    "value": 12.88,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -11863,16 +11863,16 @@
      "d": "5:08"
     }
    ],
-   "have": 1703,
-   "want": 114,
+   "have": 1711,
+   "want": 116,
    "discogsUrl": "https://www.discogs.com/release/1422679-Maynard-Ferguson-Chameleon",
-   "forSale": 80,
+   "forSale": 81,
    "enriched": true,
    "price": {
     "value": 9.74,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -11961,13 +11961,13 @@
    "have": 200,
    "want": 37,
    "discogsUrl": "https://www.discogs.com/release/2052448-Percy-Faith-Summer-Place-76",
-   "forSale": 19,
+   "forSale": 18,
    "enriched": true,
    "price": {
     "value": 7.15,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -12092,16 +12092,16 @@
      "d": ""
     }
    ],
-   "have": 467,
+   "have": 465,
    "want": 10,
    "discogsUrl": "https://www.discogs.com/release/4065096-Various-Excerpts-From-The-Greatest-Moments-In-Sports",
    "forSale": 78,
    "enriched": true,
    "price": {
-    "value": 4.24,
+    "value": 4.2,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -12209,16 +12209,16 @@
      "d": "2:55"
     }
    ],
-   "have": 9564,
-   "want": 307,
+   "have": 9600,
+   "want": 306,
    "discogsUrl": "https://www.discogs.com/release/3280247-Simon-Garfunkel-Simon-And-Garfunkels-Greatest-Hits",
-   "forSale": 84,
+   "forSale": 83,
    "enriched": true,
    "price": {
-    "value": 15.29,
+    "value": 19.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -12281,16 +12281,16 @@
      "d": "9:04"
     }
    ],
-   "have": 586,
-   "want": 57,
+   "have": 587,
+   "want": 59,
    "discogsUrl": "https://www.discogs.com/release/2400337-Various-God-Rest-Ye-Merry-Jazzmen",
-   "forSale": 5,
+   "forSale": 4,
    "enriched": true,
    "price": {
     "value": 6.42,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -12366,13 +12366,13 @@
    "have": 39,
    "want": 1,
    "discogsUrl": "https://www.discogs.com/release/13474978-Detroit-Symphony-Orchestra-The-Detroit-Symphony-Orchestra-Golden-Anniversary-Collection",
-   "forSale": 1,
+   "forSale": 2,
    "enriched": true,
    "price": {
     "value": 4.58,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -12508,8 +12508,8 @@
      "d": ""
     }
    ],
-   "have": 3844,
-   "want": 49,
+   "have": 3873,
+   "want": 51,
    "discogsUrl": "https://www.discogs.com/release/722364-Various-The-Great-Songs-Of-Christmas-Album-Seven",
    "forSale": 60,
    "enriched": true,
@@ -12517,7 +12517,7 @@
     "value": 6.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -12611,16 +12611,16 @@
      "d": "2:26"
     }
    ],
-   "have": 1578,
-   "want": 701,
+   "have": 1584,
+   "want": 704,
    "discogsUrl": "https://www.discogs.com/release/9270276-She-Him-Christmas-Party",
-   "forSale": 9,
+   "forSale": 7,
    "enriched": true,
    "price": {
     "value": 97.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -12713,16 +12713,16 @@
      "d": "2:56"
     }
    ],
-   "have": 14364,
-   "want": 314,
+   "have": 14426,
+   "want": 318,
    "discogsUrl": "https://www.discogs.com/release/701095-James-Taylor-2-JT",
-   "forSale": 300,
+   "forSale": 292,
    "enriched": true,
    "price": {
     "value": 9,
     "currency": "USD",
     "basis": "Suggested · VG",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -12795,16 +12795,16 @@
      "d": "6:03"
     }
    ],
-   "have": 14653,
-   "want": 2339,
+   "have": 14733,
+   "want": 2347,
    "discogsUrl": "https://www.discogs.com/release/877385-Weather-Report-Heavy-Weather",
-   "forSale": 68,
+   "forSale": 71,
    "enriched": true,
    "price": {
     "value": 25.97,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -12945,8 +12945,8 @@
      "d": "5:27"
     }
    ],
-   "have": 14351,
-   "want": 1360,
+   "have": 14417,
+   "want": 1362,
    "discogsUrl": "https://www.discogs.com/release/1326435-Billy-Joel-Greatest-Hits-Volume-I-Volume-II",
    "forSale": 61,
    "enriched": true,
@@ -12954,7 +12954,7 @@
     "value": 55.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -13013,16 +13013,16 @@
      "d": "9:32"
     }
    ],
-   "have": 26077,
-   "want": 7235,
+   "have": 26201,
+   "want": 7276,
    "discogsUrl": "https://www.discogs.com/release/2825456-Miles-Davis-Kind-Of-Blue",
-   "forSale": 24,
+   "forSale": 25,
    "enriched": true,
    "price": {
     "value": 21.44,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -13070,16 +13070,16 @@
      "d": ""
     }
    ],
-   "have": 292,
+   "have": 293,
    "want": 188,
    "discogsUrl": "https://www.discogs.com/release/388486-The-Rappin-Reverend-Featuring-The-Haydens-I-Aint-Into-That",
    "forSale": 42,
    "enriched": true,
    "price": {
-    "value": 9.58,
+    "value": 9.46,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -13132,7 +13132,7 @@
     "value": 12,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -13216,16 +13216,16 @@
      "d": "2:53"
     }
    ],
-   "have": 2571,
-   "want": 217,
+   "have": 2572,
+   "want": 218,
    "discogsUrl": "https://www.discogs.com/release/10758930-George-Harrison-George-Harrison",
-   "forSale": 60,
+   "forSale": 57,
    "enriched": true,
    "price": {
     "value": 13,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -13313,16 +13313,16 @@
      "d": "3:50"
     }
    ],
-   "have": 6283,
-   "want": 397,
+   "have": 6304,
+   "want": 402,
    "discogsUrl": "https://www.discogs.com/release/2906260-George-Harrison-Cloud-Nine",
-   "forSale": 71,
+   "forSale": 66,
    "enriched": true,
    "price": {
     "value": 19.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -13467,7 +13467,7 @@
      "d": ""
     }
    ],
-   "have": 118,
+   "have": 119,
    "want": 89,
    "discogsUrl": "https://www.discogs.com/release/4510782-Burl-Ives-Original-Sound-Track-And-Music-From-Rudolph-The-Red-Nosed-Reindeer",
    "forSale": 0,
@@ -13476,7 +13476,7 @@
     "value": 21.67,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -13555,16 +13555,16 @@
      "d": "8:31"
     }
    ],
-   "have": 13749,
-   "want": 1599,
+   "have": 13833,
+   "want": 1610,
    "discogsUrl": "https://www.discogs.com/release/1031476-The-Who-Whos-Next",
-   "forSale": 46,
+   "forSale": 44,
    "enriched": true,
    "price": {
     "value": 15.29,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -13664,16 +13664,16 @@
      "d": "3:37"
     }
    ],
-   "have": 20747,
-   "want": 2489,
+   "have": 20822,
+   "want": 2494,
    "discogsUrl": "https://www.discogs.com/release/9173990-Beastie-Boys-Licensed-To-Ill",
-   "forSale": 90,
+   "forSale": 81,
    "enriched": true,
    "price": {
-    "value": 25.16,
+    "value": 25.32,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -13756,16 +13756,16 @@
      "d": ""
     }
    ],
-   "have": 1555,
+   "have": 1562,
    "want": 34,
    "discogsUrl": "https://www.discogs.com/release/3134236-No-Artist-Snoopys-Christmas",
-   "forSale": 20,
+   "forSale": 19,
    "enriched": true,
    "price": {
     "value": 12.35,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -13855,7 +13855,7 @@
      "d": ""
     }
    ],
-   "have": 1225,
+   "have": 1233,
    "want": 825,
    "discogsUrl": "https://www.discogs.com/release/2137409-Unknown-Artist-The-Official-Album-Of-Walt-Disney-World-Epcot-Center",
    "forSale": 20,
@@ -13864,7 +13864,7 @@
     "value": 63.75,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -13937,7 +13937,7 @@
      "d": ""
     }
    ],
-   "have": 246,
+   "have": 247,
    "want": 25,
    "discogsUrl": "https://www.discogs.com/release/9996893-Various-Mousercise",
    "forSale": 3,
@@ -13946,7 +13946,7 @@
     "value": 1.94,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -14027,7 +14027,7 @@
     "value": 11.41,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -14121,7 +14121,7 @@
     }
    ],
    "have": 71,
-   "want": 24,
+   "want": 25,
    "discogsUrl": "https://www.discogs.com/release/5326592-Various-Folk-Heroes",
    "forSale": 0,
    "enriched": true,
@@ -14129,7 +14129,7 @@
     "value": 43.97,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -14201,7 +14201,7 @@
     "value": 45.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -14300,7 +14300,7 @@
     "value": 131.87,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -14384,7 +14384,7 @@
      "d": ""
     }
    ],
-   "have": 115,
+   "have": 116,
    "want": 13,
    "discogsUrl": "https://www.discogs.com/release/9837060-Uncle-Remus-4-Stories-Of-Uncle-Remus",
    "forSale": 9,
@@ -14393,7 +14393,7 @@
     "value": 19.12,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -14477,16 +14477,16 @@
      "d": ""
     }
    ],
-   "have": 982,
+   "have": 983,
    "want": 62,
    "discogsUrl": "https://www.discogs.com/release/1770200-Various-Pinocchio",
-   "forSale": 30,
+   "forSale": 32,
    "enriched": true,
    "price": {
     "value": 11.55,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -14530,16 +14530,16 @@
      "d": ""
     }
    ],
-   "have": 235,
+   "have": 237,
    "want": 18,
    "discogsUrl": "https://www.discogs.com/release/5805034-Kevin-Corcoran-The-Story-Of-The-Swiss-Family-Robinson",
-   "forSale": 7,
+   "forSale": 8,
    "enriched": true,
    "price": {
     "value": 15.29,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -14615,15 +14615,15 @@
     }
    ],
    "have": 415,
-   "want": 55,
+   "want": 56,
    "discogsUrl": "https://www.discogs.com/release/3751203-The-Jungle-VIPs-Songs-From-The-Jungle-Book-And-Other-Jungle-Favorites",
-   "forSale": 7,
+   "forSale": 8,
    "enriched": true,
    "price": {
     "value": 13.65,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -14731,8 +14731,8 @@
      "d": "1:27"
     }
    ],
-   "have": 443,
-   "want": 185,
+   "have": 446,
+   "want": 184,
    "discogsUrl": "https://www.discogs.com/release/6190862-Various-A-Musical-Souvenir-Of-Walt-Disney-Worlds-Magic-Kingdom",
    "forSale": 22,
    "enriched": true,
@@ -14740,7 +14740,7 @@
     "value": 26,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -14839,16 +14839,16 @@
      "d": "4:01"
     }
    ],
-   "have": 1383,
+   "have": 1389,
    "want": 448,
    "discogsUrl": "https://www.discogs.com/release/8851132-Franz-Ferdinand-You-Could-Have-It-So-Much-Better",
-   "forSale": 36,
+   "forSale": 34,
    "enriched": true,
    "price": {
-    "value": 25.59,
+    "value": 25.32,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -14937,16 +14937,16 @@
      "d": "2:35"
     }
    ],
-   "have": 2561,
-   "want": 52,
+   "have": 2569,
+   "want": 53,
    "discogsUrl": "https://www.discogs.com/release/5670685-The-Grassroots-Golden-Grass-Their-Greatest-Hits",
-   "forSale": 68,
+   "forSale": 69,
    "enriched": true,
    "price": {
     "value": 4.41,
     "currency": "USD",
     "basis": "Suggested · G",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -15027,16 +15027,16 @@
      "d": "2:01"
     }
    ],
-   "have": 5534,
-   "want": 379,
+   "have": 5568,
+   "want": 380,
    "discogsUrl": "https://www.discogs.com/release/4920241-Joe-Walsh-The-Smoker-You-DrinkPlayer-You-Get",
-   "forSale": 45,
+   "forSale": 46,
    "enriched": true,
    "price": {
     "value": 4.66,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -15121,7 +15121,7 @@
      "d": "4:14"
     }
    ],
-   "have": 164,
+   "have": 166,
    "want": 80,
    "discogsUrl": "https://www.discogs.com/release/11862457-Bobby-Blue-Bland-His-California-Album",
    "forSale": 9,
@@ -15130,7 +15130,7 @@
     "value": 12.97,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -15210,16 +15210,16 @@
      "d": "4:14"
     }
    ],
-   "have": 39280,
-   "want": 5651,
+   "have": 39492,
+   "want": 5675,
    "discogsUrl": "https://www.discogs.com/release/190219-The-Cars-The-Cars",
-   "forSale": 61,
+   "forSale": 60,
    "enriched": true,
    "price": {
     "value": 71.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -15303,16 +15303,16 @@
      "d": "7:14"
     }
    ],
-   "have": 3286,
-   "want": 809,
+   "have": 3296,
+   "want": 808,
    "discogsUrl": "https://www.discogs.com/release/2589095-Doors-LA-Woman",
-   "forSale": 51,
+   "forSale": 48,
    "enriched": true,
    "price": {
     "value": 23.26,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -15396,16 +15396,16 @@
      "d": "3:05"
     }
    ],
-   "have": 15291,
-   "want": 628,
+   "have": 15394,
+   "want": 639,
    "discogsUrl": "https://www.discogs.com/release/4271203-Carly-Simon-No-Secrets",
-   "forSale": 130,
+   "forSale": 123,
    "enriched": true,
    "price": {
-    "value": 41.33,
+    "value": 40.89,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -15479,16 +15479,16 @@
      "d": "3:44"
     }
    ],
-   "have": 3485,
-   "want": 191,
+   "have": 3487,
+   "want": 193,
    "discogsUrl": "https://www.discogs.com/release/8475206-Boston-Dont-Look-Back",
-   "forSale": 62,
+   "forSale": 61,
    "enriched": true,
    "price": {
     "value": 13.76,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -15569,16 +15569,16 @@
      "d": "5:56"
     }
    ],
-   "have": 5931,
-   "want": 2783,
+   "have": 5963,
+   "want": 2793,
    "discogsUrl": "https://www.discogs.com/release/416178-Minnie-Riperton-Perfect-Angel",
-   "forSale": 31,
+   "forSale": 32,
    "enriched": true,
    "price": {
     "value": 64.97,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -15662,16 +15662,16 @@
      "d": "4:26"
     }
    ],
-   "have": 20595,
-   "want": 1048,
+   "have": 20664,
+   "want": 1053,
    "discogsUrl": "https://www.discogs.com/release/881492-REO-Speedwagon-Hi-Infidelity",
-   "forSale": 156,
+   "forSale": 155,
    "enriched": true,
    "price": {
     "value": 87.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -15752,16 +15752,16 @@
      "d": "4:57"
     }
    ],
-   "have": 10972,
-   "want": 1348,
+   "have": 11031,
+   "want": 1356,
    "discogsUrl": "https://www.discogs.com/release/1283692-Michael-Jackson-Thriller",
-   "forSale": 39,
+   "forSale": 35,
    "enriched": true,
    "price": {
     "value": 11.28,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -15846,16 +15846,16 @@
      "d": "3:40"
     }
    ],
-   "have": 1710,
-   "want": 71,
+   "have": 1714,
+   "want": 72,
    "discogsUrl": "https://www.discogs.com/release/1724105-The-Kings-Are-Here",
-   "forSale": 22,
+   "forSale": 23,
    "enriched": true,
    "price": {
     "value": 1.69,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -15950,10 +15950,10 @@
    "forSale": 3,
    "enriched": true,
    "price": {
-    "value": 10.37,
+    "value": 10.26,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -16037,15 +16037,15 @@
     }
    ],
    "have": 310,
-   "want": 46,
+   "want": 47,
    "discogsUrl": "https://www.discogs.com/release/2741123-The-Paybacks-Knock-Loud",
-   "forSale": 10,
+   "forSale": 9,
    "enriched": true,
    "price": {
-    "value": 18.09,
+    "value": 17.89,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -16134,7 +16134,7 @@
     }
    ],
    "have": 46,
-   "want": 27,
+   "want": 28,
    "discogsUrl": "https://www.discogs.com/release/4316984-The-Paybacks-Harder-And-Harder",
    "forSale": 1,
    "enriched": true,
@@ -16142,7 +16142,7 @@
     "value": 23.38,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -16227,16 +16227,16 @@
      "d": ""
     }
    ],
-   "have": 2627,
+   "have": 2637,
    "want": 690,
    "discogsUrl": "https://www.discogs.com/release/5016381-Toots-The-Maytals-Funky-Kingston",
-   "forSale": 17,
+   "forSale": 18,
    "enriched": true,
    "price": {
-    "value": 38.03,
+    "value": 37.63,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -16341,7 +16341,7 @@
     "value": 6.12,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -16443,7 +16443,7 @@
     "value": 13,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -16527,7 +16527,7 @@
      "d": ""
     }
    ],
-   "have": 52,
+   "have": 54,
    "want": 5,
    "discogsUrl": "https://www.discogs.com/release/11062411-Various-Here-Comes-Santa-Claus",
    "forSale": 1,
@@ -16536,7 +16536,7 @@
     "value": 6.37,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -16620,8 +16620,8 @@
      "d": ""
     }
    ],
-   "have": 245,
-   "want": 5,
+   "have": 246,
+   "want": 6,
    "discogsUrl": "https://www.discogs.com/release/2741760-Bing-Crosby-Crosby-Classics",
    "forSale": 23,
    "enriched": true,
@@ -16629,7 +16629,7 @@
     "value": 6.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -16805,16 +16805,16 @@
      "d": ""
     }
    ],
-   "have": 4738,
-   "want": 508,
+   "have": 4743,
+   "want": 507,
    "discogsUrl": "https://www.discogs.com/release/6098334-Various-Tyler-Bates-Guardians-Of-The-Galaxy-Songs-From-The-Motion-Picture",
-   "forSale": 18,
+   "forSale": 17,
    "enriched": true,
    "price": {
-    "value": 58.09,
+    "value": 57.47,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -16932,16 +16932,16 @@
      "d": ""
     }
    ],
-   "have": 8770,
-   "want": 664,
+   "have": 8853,
+   "want": 671,
    "discogsUrl": "https://www.discogs.com/release/9805453-Queen-Greatest-Hits-II",
-   "forSale": 84,
+   "forSale": 55,
    "enriched": true,
    "price": {
-    "value": 33.67,
+    "value": 33.31,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -17127,16 +17127,16 @@
      "d": "1:00"
     }
    ],
-   "have": 16788,
-   "want": 1813,
+   "have": 16913,
+   "want": 1822,
    "discogsUrl": "https://www.discogs.com/release/10612841-Various-Guardians-Of-The-Galaxy-Vol-2",
-   "forSale": 69,
+   "forSale": 70,
    "enriched": true,
    "price": {
-    "value": 23.06,
+    "value": 23.21,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -17236,7 +17236,7 @@
      "d": ""
     }
    ],
-   "have": 3299,
+   "have": 3306,
    "want": 1070,
    "discogsUrl": "https://www.discogs.com/release/1236418-The-Dirtbombs-Ultraglide-In-Black",
    "forSale": 12,
@@ -17245,7 +17245,7 @@
     "value": 77.99,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -17319,16 +17319,16 @@
      "d": "3:50"
     }
    ],
-   "have": 910,
-   "want": 115,
+   "have": 911,
+   "want": 117,
    "discogsUrl": "https://www.discogs.com/release/6783924-Third-World-Journey-To-Addis",
-   "forSale": 66,
+   "forSale": 68,
    "enriched": true,
    "price": {
-    "value": 15.53,
+    "value": 15.37,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -17463,7 +17463,7 @@
     }
    ],
    "have": 132,
-   "want": 148,
+   "want": 149,
    "discogsUrl": "https://www.discogs.com/release/2061566-The-Go-Tracking-The-Trail-Of-The-Haunted-Beat",
    "forSale": 0,
    "enriched": true,
@@ -17471,7 +17471,7 @@
     "value": 37.37,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -17590,7 +17590,7 @@
      "d": "4:40"
     }
    ],
-   "have": 1050,
+   "have": 1051,
    "want": 446,
    "discogsUrl": "https://www.discogs.com/release/13613913-Electric-Light-Orchestra-Out-Of-The-Blue",
    "forSale": 9,
@@ -17599,7 +17599,7 @@
     "value": 30.58,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -17685,16 +17685,16 @@
      "d": "3:43"
     }
    ],
-   "have": 3982,
-   "want": 596,
+   "have": 3994,
+   "want": 594,
    "discogsUrl": "https://www.discogs.com/release/12832199-Britney-Spears-Baby-One-More-Time",
    "forSale": 30,
    "enriched": true,
    "price": {
-    "value": 21.43,
+    "value": 21.2,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -17776,8 +17776,8 @@
      "d": "3:34"
     }
    ],
-   "have": 142,
-   "want": 85,
+   "have": 144,
+   "want": 84,
    "discogsUrl": "https://www.discogs.com/release/4932653-Concept-Neuf-Concept-Neuf",
    "forSale": 17,
    "enriched": true,
@@ -17785,7 +17785,7 @@
     "value": 9.71,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -17906,13 +17906,13 @@
    "have": 158,
    "want": 60,
    "discogsUrl": "https://www.discogs.com/release/14440775-The-Vandals-Oi-To-The-World-Live-In-Concert",
-   "forSale": 13,
+   "forSale": 16,
    "enriched": true,
    "price": {
     "value": 19.58,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -18006,16 +18006,16 @@
      "d": "2:18"
     }
    ],
-   "have": 316,
+   "have": 315,
    "want": 9,
    "discogsUrl": "https://www.discogs.com/release/7437722-Dion-3-Dion-Sings-His-Greatest-Hits",
-   "forSale": 26,
+   "forSale": 24,
    "enriched": true,
    "price": {
     "value": 7.15,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -18109,7 +18109,7 @@
      "d": "2:30"
     }
    ],
-   "have": 73,
+   "have": 74,
    "want": 22,
    "discogsUrl": "https://www.discogs.com/release/1781615-Bobby-Vee-And-The-Strangers-17-Look-At-Me-Girl",
    "forSale": 13,
@@ -18118,7 +18118,7 @@
     "value": 11.69,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -18165,10 +18165,10 @@
    "forSale": 8,
    "enriched": true,
    "price": {
-    "value": 5.83,
+    "value": 5.76,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -18218,10 +18218,10 @@
    "forSale": 4,
    "enriched": true,
    "price": {
-    "value": 7.67,
+    "value": 7.57,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -18360,16 +18360,16 @@
      "d": "5:41"
     }
    ],
-   "have": 13462,
+   "have": 13525,
    "want": 884,
    "discogsUrl": "https://www.discogs.com/release/1863994-The-Rolling-Stones-Hot-Rocks-1964-1971",
-   "forSale": 53,
+   "forSale": 51,
    "enriched": true,
    "price": {
     "value": 32.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -18475,16 +18475,16 @@
      "d": ""
     }
    ],
-   "have": 425,
-   "want": 128,
+   "have": 426,
+   "want": 127,
    "discogsUrl": "https://www.discogs.com/release/15854160-Jimmy-Buffett-Life-On-The-Flip-Side",
-   "forSale": 1,
+   "forSale": 2,
    "enriched": true,
    "price": {
     "value": 82.55,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -18602,16 +18602,16 @@
      "d": "2:20"
     }
    ],
-   "have": 2684,
-   "want": 388,
+   "have": 2695,
+   "want": 390,
    "discogsUrl": "https://www.discogs.com/release/4321633-Dead-Kennedys-Give-Me-Convenience-Or-Give-Me-Death",
-   "forSale": 5,
+   "forSale": 4,
    "enriched": true,
    "price": {
     "value": 16.24,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -18785,8 +18785,8 @@
      "d": ""
     }
    ],
-   "have": 454,
-   "want": 204,
+   "have": 456,
+   "want": 206,
    "discogsUrl": "https://www.discogs.com/release/12763693-Guided-By-Voices-Alien-Lanes",
    "forSale": 5,
    "enriched": true,
@@ -18794,7 +18794,7 @@
     "value": 17.22,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -18949,16 +18949,16 @@
      "d": "1:17"
     }
    ],
-   "have": 8401,
-   "want": 146,
+   "have": 8445,
+   "want": 145,
    "discogsUrl": "https://www.discogs.com/release/2462950-Neil-Diamond-Hot-August-Night",
-   "forSale": 101,
+   "forSale": 99,
    "enriched": true,
    "price": {
     "value": 38.35,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -19047,8 +19047,8 @@
      "d": ""
     }
    ],
-   "have": 496,
-   "want": 58,
+   "have": 497,
+   "want": 59,
    "discogsUrl": "https://www.discogs.com/release/3171788-Jimmy-Buffett-A1A",
    "forSale": 2,
    "enriched": true,
@@ -19056,7 +19056,7 @@
     "value": 43.05,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -19149,7 +19149,7 @@
      "d": "3:32"
     }
    ],
-   "have": 574,
+   "have": 577,
    "want": 28,
    "discogsUrl": "https://www.discogs.com/release/1358996-Neil-Diamond-His-12-Greatest-Hits",
    "forSale": 6,
@@ -19158,7 +19158,7 @@
     "value": 9.74,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -19252,16 +19252,16 @@
      "d": "2:49"
     }
    ],
-   "have": 3814,
-   "want": 115,
+   "have": 3851,
+   "want": 118,
    "discogsUrl": "https://www.discogs.com/release/4330664-Bing-Crosby-Merry-Christmas",
-   "forSale": 10,
+   "forSale": 9,
    "enriched": true,
    "price": {
     "value": 9.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -19346,16 +19346,16 @@
      "d": "3:56"
     }
    ],
-   "have": 2204,
-   "want": 118,
+   "have": 2220,
+   "want": 120,
    "discogsUrl": "https://www.discogs.com/release/4384920-Elton-John-Greatest-Hits",
-   "forSale": 16,
+   "forSale": 15,
    "enriched": true,
    "price": {
-    "value": 11.46,
+    "value": 15.29,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -19444,16 +19444,16 @@
      "d": "6:19"
     }
    ],
-   "have": 157,
+   "have": 158,
    "want": 28,
    "discogsUrl": "https://www.discogs.com/release/8201012-Jimmy-Buffett-Living-And-Dying-In-34-Time",
    "forSale": 2,
    "enriched": true,
    "price": {
-    "value": 13.42,
+    "value": 13.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -19553,16 +19553,16 @@
      "d": "3:45"
     }
    ],
-   "have": 7555,
-   "want": 101,
+   "have": 7588,
+   "want": 102,
    "discogsUrl": "https://www.discogs.com/release/1585386-Marvin-Hamlisch-The-Sting-Original-Motion-Picture-Soundtrack",
-   "forSale": 240,
+   "forSale": 236,
    "enriched": true,
    "price": {
     "value": 6.47,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -19606,16 +19606,16 @@
      "d": "2:49"
     }
    ],
-   "have": 1649,
-   "want": 144,
+   "have": 1652,
+   "want": 146,
    "discogsUrl": "https://www.discogs.com/release/739149-Elton-John-Bennie-And-The-Jets",
-   "forSale": 50,
+   "forSale": 49,
    "enriched": true,
    "price": {
     "value": 9.18,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -19710,16 +19710,16 @@
      "d": "3:38"
     }
    ],
-   "have": 3169,
+   "have": 3183,
    "want": 56,
    "discogsUrl": "https://www.discogs.com/release/614012-Trooper-4-Hot-Shots",
-   "forSale": 9,
+   "forSale": 8,
    "enriched": true,
    "price": {
-    "value": 6.31,
+    "value": 7.26,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -19805,7 +19805,7 @@
      "d": "3:23"
     }
    ],
-   "have": 1285,
+   "have": 1291,
    "want": 35,
    "discogsUrl": "https://www.discogs.com/release/3987355-Jimmy-Buffett-Volcano",
    "forSale": 17,
@@ -19814,7 +19814,7 @@
     "value": 16.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -19902,16 +19902,16 @@
      "d": "2:48"
     }
    ],
-   "have": 1875,
-   "want": 163,
+   "have": 1884,
+   "want": 165,
    "discogsUrl": "https://www.discogs.com/release/6376693-Jimmy-Buffett-One-Particular-Harbour",
-   "forSale": 32,
+   "forSale": 29,
    "enriched": true,
    "price": {
     "value": 38.24,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -20007,16 +20007,16 @@
      "d": "3:05"
     }
    ],
-   "have": 2514,
-   "want": 88,
+   "have": 2515,
+   "want": 91,
    "discogsUrl": "https://www.discogs.com/release/1780330-Various-Miami-Vice-Music-From-The-Television-Series",
-   "forSale": 71,
+   "forSale": 70,
    "enriched": true,
    "price": {
     "value": 10.4,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -20135,8 +20135,8 @@
      "d": "2:45"
     }
    ],
-   "have": 1933,
-   "want": 637,
+   "have": 1934,
+   "want": 643,
    "discogsUrl": "https://www.discogs.com/release/2119955-Elton-John-Goodbye-Yellow-Brick-Road",
    "forSale": 8,
    "enriched": true,
@@ -20144,7 +20144,7 @@
     "value": 11.7,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -20226,7 +20226,7 @@
      "d": ""
     }
    ],
-   "have": 836,
+   "have": 838,
    "want": 32,
    "discogsUrl": "https://www.discogs.com/release/1934889-Jimmy-Buffett-Coconut-Telegraph",
    "forSale": 6,
@@ -20235,7 +20235,7 @@
     "value": 11.21,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -20314,7 +20314,7 @@
      "d": "3:46"
     }
    ],
-   "have": 11705,
+   "have": 11766,
    "want": 333,
    "discogsUrl": "https://www.discogs.com/release/1626427-Bachman-Turner-Overdrive-Not-Fragile",
    "forSale": 176,
@@ -20323,7 +20323,7 @@
     "value": 32.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -20418,8 +20418,8 @@
      "d": ""
     }
    ],
-   "have": 2996,
-   "want": 319,
+   "have": 3022,
+   "want": 321,
    "discogsUrl": "https://www.discogs.com/release/6348757-She-Him-A-Very-She-Him-Christmas",
    "forSale": 13,
    "enriched": true,
@@ -20427,7 +20427,7 @@
     "value": 19.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -20516,7 +20516,7 @@
      "d": "2:23"
     }
    ],
-   "have": 99,
+   "have": 101,
    "want": 16,
    "discogsUrl": "https://www.discogs.com/release/5469031-The-Osmond-Brothers-We-Sing-You-A-Merry-Christmas",
    "forSale": 11,
@@ -20525,7 +20525,7 @@
     "value": 4.58,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -20613,16 +20613,16 @@
      "d": "1:57"
     }
    ],
-   "have": 5383,
+   "have": 5399,
    "want": 92,
    "discogsUrl": "https://www.discogs.com/release/1583551-Hermans-Hermits-The-Best-Of-Hermans-Hermits",
-   "forSale": 98,
+   "forSale": 99,
    "enriched": true,
    "price": {
     "value": 19,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -20667,16 +20667,16 @@
      "d": "3:36"
     }
    ],
-   "have": 3069,
-   "want": 307,
+   "have": 3077,
+   "want": 308,
    "discogsUrl": "https://www.discogs.com/release/641052-Meco-Star-Wars-ThemeCantina-Band",
-   "forSale": 134,
+   "forSale": 130,
    "enriched": true,
    "price": {
     "value": 4,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -20832,8 +20832,8 @@
      "d": "5:10"
     }
    ],
-   "have": 263,
-   "want": 71,
+   "have": 265,
+   "want": 74,
    "discogsUrl": "https://www.discogs.com/release/13458860-Various-A-Motown-Christmas",
    "forSale": 0,
    "enriched": true,
@@ -20841,7 +20841,7 @@
     "value": 18.68,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -20937,16 +20937,16 @@
      "d": ""
     }
    ],
-   "have": 2228,
+   "have": 2238,
    "want": 66,
    "discogsUrl": "https://www.discogs.com/release/959492-Neil-Diamond-Sweet-Caroline",
-   "forSale": 107,
+   "forSale": 110,
    "enriched": true,
    "price": {
     "value": 9.01,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -21045,16 +21045,16 @@
      "d": ""
     }
    ],
-   "have": 2542,
-   "want": 889,
+   "have": 2573,
+   "want": 893,
    "discogsUrl": "https://www.discogs.com/release/6052844-The-Fratellis-Costello-Music",
-   "forSale": 35,
+   "forSale": 6,
    "enriched": true,
    "price": {
-    "value": 24.5,
+    "value": 29.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -21165,8 +21165,8 @@
      "d": "1:51"
     }
    ],
-   "have": 1069,
-   "want": 429,
+   "have": 1083,
+   "want": 428,
    "discogsUrl": "https://www.discogs.com/release/20677912-Tally-Hall-Marvins-Marvelous-Mechanical-Museum",
    "forSale": 1,
    "enriched": true,
@@ -21174,7 +21174,7 @@
     "value": 64.99,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -21263,16 +21263,16 @@
      "d": "4:36"
     }
    ],
-   "have": 9265,
-   "want": 1584,
+   "have": 9306,
+   "want": 1590,
    "discogsUrl": "https://www.discogs.com/release/3523996-The-Black-Keys-Attack-Release",
-   "forSale": 68,
+   "forSale": 53,
    "enriched": true,
    "price": {
-    "value": 29.73,
+    "value": 34.21,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -21354,15 +21354,15 @@
     }
    ],
    "have": 58,
-   "want": 186,
+   "want": 185,
    "discogsUrl": "https://www.discogs.com/release/3095736-The-Go-Free-Electricity",
-   "forSale": 1,
+   "forSale": 2,
    "enriched": true,
    "price": {
     "value": 113.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -21462,7 +21462,7 @@
     "value": 7.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -21557,16 +21557,16 @@
      "d": "3:47"
     }
    ],
-   "have": 35963,
-   "want": 5117,
+   "have": 36147,
+   "want": 5151,
    "discogsUrl": "https://www.discogs.com/release/1395530-Carole-King-Tapestry",
-   "forSale": 54,
+   "forSale": 55,
    "enriched": true,
    "price": {
     "value": 194.97,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -21676,7 +21676,7 @@
     "value": 8.45,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -21765,16 +21765,16 @@
      "d": "2:58"
     }
    ],
-   "have": 47162,
-   "want": 7336,
+   "have": 47356,
+   "want": 7368,
    "discogsUrl": "https://www.discogs.com/release/8162188-David-Bowie-The-Rise-And-Fall-Of-Ziggy-Stardust-And-The-Spiders-From-Mars",
-   "forSale": 74,
+   "forSale": 72,
    "enriched": true,
    "price": {
-    "value": 24.58,
+    "value": 20.52,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -21848,16 +21848,16 @@
      "d": "8:31"
     }
    ],
-   "have": 340,
+   "have": 341,
    "want": 30,
    "discogsUrl": "https://www.discogs.com/release/9659400-Harold-Melvin-The-Blue-Notes-Collectors-Item",
    "forSale": 20,
    "enriched": true,
    "price": {
-    "value": 2.75,
+    "value": 2.72,
     "currency": "USD",
     "basis": "Suggested · F",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -21957,7 +21957,7 @@
     "value": 20.6,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -22050,8 +22050,8 @@
      "d": "2:47"
     }
    ],
-   "have": 2532,
-   "want": 31,
+   "have": 2546,
+   "want": 33,
    "discogsUrl": "https://www.discogs.com/release/2053178-The-4-Seasons-The-4-Seasons-Gold-Vault-Of-Hits",
    "forSale": 92,
    "enriched": true,
@@ -22059,7 +22059,7 @@
     "value": 17.88,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -22162,16 +22162,16 @@
      "d": "1:55"
     }
    ],
-   "have": 1805,
+   "have": 1816,
    "want": 90,
    "discogsUrl": "https://www.discogs.com/release/7966331-The-Beatles-1st-Live-Recordings-Volume-Two",
-   "forSale": 49,
+   "forSale": 48,
    "enriched": true,
    "price": {
     "value": 9.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -22305,16 +22305,16 @@
      "d": ""
     }
    ],
-   "have": 8059,
-   "want": 2072,
+   "have": 8083,
+   "want": 2077,
    "discogsUrl": "https://www.discogs.com/release/760360-Misfits-Misfits",
-   "forSale": 19,
+   "forSale": 17,
    "enriched": true,
    "price": {
-    "value": 58.78,
+    "value": 58.16,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -22442,16 +22442,16 @@
      "d": "2:42"
     }
    ],
-   "have": 7948,
-   "want": 814,
+   "have": 8034,
+   "want": 817,
    "discogsUrl": "https://www.discogs.com/release/10531798-ABBA-Gold-Greatest-Hits",
-   "forSale": 31,
+   "forSale": 27,
    "enriched": true,
    "price": {
     "value": 29.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -22538,16 +22538,16 @@
      "d": "4:57"
     }
    ],
-   "have": 7401,
-   "want": 1586,
+   "have": 7422,
+   "want": 1580,
    "discogsUrl": "https://www.discogs.com/release/3461309-Michael-Kiwanuka-Home-Again",
-   "forSale": 77,
+   "forSale": 64,
    "enriched": true,
    "price": {
     "value": 26.83,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -22609,16 +22609,16 @@
      "d": "20:34"
     }
    ],
-   "have": 5762,
-   "want": 169,
+   "have": 5790,
+   "want": 172,
    "discogsUrl": "https://www.discogs.com/release/684693-Vangelis-Chariots-Of-Fire",
-   "forSale": 221,
+   "forSale": 223,
    "enriched": true,
    "price": {
-    "value": 16.67,
+    "value": 16.46,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -22702,16 +22702,16 @@
      "d": "5:52"
     }
    ],
-   "have": 16939,
-   "want": 1552,
+   "have": 17020,
+   "want": 1561,
    "discogsUrl": "https://www.discogs.com/release/412741-Heart-Little-Queen",
-   "forSale": 71,
+   "forSale": 65,
    "enriched": true,
    "price": {
     "value": 32.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -22802,16 +22802,16 @@
      "d": "4:15"
     }
    ],
-   "have": 21209,
-   "want": 1920,
+   "have": 21264,
+   "want": 1937,
    "discogsUrl": "https://www.discogs.com/release/530930-Daryl-Hall-John-Oates-Private-Eyes",
-   "forSale": 93,
+   "forSale": 89,
    "enriched": true,
    "price": {
-    "value": 19.36,
+    "value": 19.16,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -22908,7 +22908,7 @@
     "value": 10.31,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -22995,16 +22995,16 @@
      "d": "2:35"
     }
    ],
-   "have": 9851,
-   "want": 478,
+   "have": 9934,
+   "want": 483,
    "discogsUrl": "https://www.discogs.com/release/1421937-Elvis-Presley-Elvis-Christmas-Album",
-   "forSale": 60,
+   "forSale": 62,
    "enriched": true,
    "price": {
     "value": 26.76,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -23087,7 +23087,7 @@
      "d": "3:06"
     }
    ],
-   "have": 509,
+   "have": 511,
    "want": 9,
    "discogsUrl": "https://www.discogs.com/release/3079811-Glenn-Miller-And-His-Orchestra-The-Original-Recordings",
    "forSale": 22,
@@ -23096,7 +23096,7 @@
     "value": 1.8,
     "currency": "USD",
     "basis": "Suggested · VG",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -23160,16 +23160,16 @@
      "d": ""
     }
    ],
-   "have": 1543,
-   "want": 112,
+   "have": 1547,
+   "want": 113,
    "discogsUrl": "https://www.discogs.com/release/354378-Tomita-Kosmos",
    "forSale": 143,
    "enriched": true,
    "price": {
-    "value": 8.3,
+    "value": 8.21,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -23253,8 +23253,8 @@
      "d": "2:59"
     }
    ],
-   "have": 4090,
-   "want": 603,
+   "have": 4102,
+   "want": 607,
    "discogsUrl": "https://www.discogs.com/release/423099-Rick-Astley-Whenever-You-Need-Somebody",
    "forSale": 41,
    "enriched": true,
@@ -23262,7 +23262,7 @@
     "value": 12.47,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -23337,15 +23337,15 @@
     }
    ],
    "have": 487,
-   "want": 452,
+   "want": 455,
    "discogsUrl": "https://www.discogs.com/release/14717616-David-Bowie-Young-Americans",
    "forSale": 11,
    "enriched": true,
    "price": {
-    "value": 40.68,
+    "value": 40.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -23449,16 +23449,16 @@
      "d": "2:35"
     }
    ],
-   "have": 1282,
-   "want": 101,
+   "have": 1283,
+   "want": 102,
    "discogsUrl": "https://www.discogs.com/release/3409136-The-Monkees-Headquarters",
-   "forSale": 34,
+   "forSale": 33,
    "enriched": true,
    "price": {
     "value": 12.34,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -23573,16 +23573,16 @@
      "d": "1:18"
     }
    ],
-   "have": 6632,
+   "have": 6677,
    "want": 209,
    "discogsUrl": "https://www.discogs.com/release/1075746-Rodgers-And-Hammerstein-Julie-Andrews-Christopher-Plummer-Conducted-By-Irwin-Kostal-The-Sound-Of-Mus",
-   "forSale": 74,
+   "forSale": 72,
    "enriched": true,
    "price": {
     "value": 13.8,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -23916,7 +23916,7 @@
      "d": ""
     }
    ],
-   "have": 557,
+   "have": 558,
    "want": 19,
    "discogsUrl": "https://www.discogs.com/release/4760860-Glenn-Miller-And-His-Orchestra-Limited-Edition-Volume-Two",
    "forSale": 16,
@@ -23925,7 +23925,7 @@
     "value": 15.29,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -24027,13 +24027,13 @@
    "have": 337,
    "want": 46,
    "discogsUrl": "https://www.discogs.com/release/2492162-José-Feliciano-José-Feliciano",
-   "forSale": 18,
+   "forSale": 16,
    "enriched": true,
    "price": {
-    "value": 18.29,
+    "value": 15.76,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -24117,8 +24117,8 @@
      "d": "4:08"
     }
    ],
-   "have": 13445,
-   "want": 301,
+   "have": 13511,
+   "want": 302,
    "discogsUrl": "https://www.discogs.com/release/4301587-The-Guess-Who-The-Best-Of-The-Guess-Who",
    "forSale": 88,
    "enriched": true,
@@ -24126,7 +24126,7 @@
     "value": 22.93,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -24205,16 +24205,16 @@
      "d": "6:09"
     }
    ],
-   "have": 1385,
+   "have": 1393,
    "want": 16,
    "discogsUrl": "https://www.discogs.com/release/2425318-Richard-Rodgers-Robert-Russell-Bennett-RCA-Victor-Symphony-Orchestra-Victory-At-Sea-Volume-1",
-   "forSale": 64,
+   "forSale": 65,
    "enriched": true,
    "price": {
     "value": 9.1,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -24288,16 +24288,16 @@
      "d": "6:06"
     }
    ],
-   "have": 858,
+   "have": 863,
    "want": 27,
    "discogsUrl": "https://www.discogs.com/release/4210744-Richard-Rodgers-Robert-Russell-Bennett-Victory-At-Sea-Vol-2",
-   "forSale": 59,
+   "forSale": 60,
    "enriched": true,
    "price": {
     "value": 26,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -24368,16 +24368,16 @@
      "d": "10:30"
     }
    ],
-   "have": 750,
+   "have": 753,
    "want": 15,
    "discogsUrl": "https://www.discogs.com/release/3481534-Richard-Rodgers-Arranged-And-Conducted-By-Robert-Russell-Bennett-Victory-At-Sea-Pictorial-Edition-Vo",
-   "forSale": 57,
+   "forSale": 59,
    "enriched": true,
    "price": {
     "value": 13.65,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -24471,7 +24471,7 @@
      "d": "2:50"
     }
    ],
-   "have": 817,
+   "have": 816,
    "want": 41,
    "discogsUrl": "https://www.discogs.com/release/6410358-John-Denver-Back-Home-Again",
    "forSale": 23,
@@ -24480,7 +24480,7 @@
     "value": 5.45,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -24573,16 +24573,16 @@
      "d": "3:02"
     }
    ],
-   "have": 452,
+   "have": 455,
    "want": 30,
    "discogsUrl": "https://www.discogs.com/release/2244527-Artie-Shaw-And-His-Orchestra-The-Best-Of-Artie-Shaw",
    "forSale": 36,
    "enriched": true,
    "price": {
-    "value": 6.91,
+    "value": 6.84,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -24696,8 +24696,8 @@
      "d": "2:30"
     }
    ],
-   "have": 1026,
-   "want": 55,
+   "have": 1035,
+   "want": 54,
    "discogsUrl": "https://www.discogs.com/release/2468824-Perry-Como-Perry-Como-Sings-Merry-Christmas-Music",
    "forSale": 21,
    "enriched": true,
@@ -24705,7 +24705,7 @@
     "value": 18.85,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -24802,8 +24802,8 @@
      "d": ""
     }
    ],
-   "have": 345,
-   "want": 83,
+   "have": 349,
+   "want": 84,
    "discogsUrl": "https://www.discogs.com/release/3198927-Elvis-Presley-Loving-You",
    "forSale": 9,
    "enriched": true,
@@ -24811,7 +24811,7 @@
     "value": 20.8,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -24907,16 +24907,16 @@
      "d": ""
     }
    ],
-   "have": 2022,
-   "want": 105,
+   "have": 2032,
+   "want": 107,
    "discogsUrl": "https://www.discogs.com/release/705900-Henry-Mancini-The-Music-From-Peter-Gunn",
-   "forSale": 66,
+   "forSale": 67,
    "enriched": true,
    "price": {
-    "value": 13.83,
+    "value": 13.68,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -25025,8 +25025,8 @@
      "d": ""
     }
    ],
-   "have": 566,
-   "want": 30,
+   "have": 572,
+   "want": 31,
    "discogsUrl": "https://www.discogs.com/release/1562356-Perry-Como-Seasons-Greetings-From-Perry-Como",
    "forSale": 27,
    "enriched": true,
@@ -25034,7 +25034,7 @@
     "value": 5.19,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -25130,8 +25130,8 @@
      "d": "2:33"
     }
    ],
-   "have": 1609,
-   "want": 125,
+   "have": 1616,
+   "want": 126,
    "discogsUrl": "https://www.discogs.com/release/1410252-Chet-Atkins-Chet-Atkins-Picks-On-The-Beatles",
    "forSale": 22,
    "enriched": true,
@@ -25139,7 +25139,7 @@
     "value": 71.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -25227,16 +25227,16 @@
      "d": "4:43"
     }
    ],
-   "have": 14523,
-   "want": 452,
+   "have": 14555,
+   "want": 453,
    "discogsUrl": "https://www.discogs.com/release/8055184-John-Denver-John-Denvers-Greatest-Hits",
-   "forSale": 80,
+   "forSale": 81,
    "enriched": true,
    "price": {
     "value": 5.88,
     "currency": "USD",
     "basis": "Suggested · G+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -25339,7 +25339,7 @@
     "value": 12.99,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -25434,16 +25434,16 @@
      "d": ""
     }
    ],
-   "have": 225,
-   "want": 443,
+   "have": 226,
+   "want": 438,
    "discogsUrl": "https://www.discogs.com/release/2911438-Brendan-Benson-Lapalco",
-   "forSale": 3,
+   "forSale": 1,
    "enriched": true,
    "price": {
     "value": 125.44,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -25549,7 +25549,7 @@
     "value": 19.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -25631,7 +25631,7 @@
     }
    ],
    "have": 273,
-   "want": 103,
+   "want": 104,
    "discogsUrl": "https://www.discogs.com/release/13952830-Screamin-Jay-Hawkins-The-Bizarre-Years",
    "forSale": 9,
    "enriched": true,
@@ -25639,7 +25639,7 @@
     "value": 25.27,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -25723,8 +25723,8 @@
      "d": "6:42"
     }
    ],
-   "have": 47168,
-   "want": 12220,
+   "have": 47398,
+   "want": 12270,
    "discogsUrl": "https://www.discogs.com/release/1044287-Neil-Young-Harvest",
    "forSale": 135,
    "enriched": true,
@@ -25732,7 +25732,7 @@
     "value": 114.71,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -25816,16 +25816,16 @@
      "d": "3:30"
     }
    ],
-   "have": 2163,
+   "have": 2172,
    "want": 97,
    "discogsUrl": "https://www.discogs.com/release/1314522-Gordon-Lightfoot-Old-Dans-Records",
-   "forSale": 73,
+   "forSale": 74,
    "enriched": true,
    "price": {
     "value": 16.9,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -25919,16 +25919,16 @@
      "d": "3:33"
     }
    ],
-   "have": 1453,
-   "want": 52,
+   "have": 1458,
+   "want": 53,
    "discogsUrl": "https://www.discogs.com/release/9540579-Gordon-Lightfoot-Cold-On-The-Shoulder",
-   "forSale": 38,
+   "forSale": 35,
    "enriched": true,
    "price": {
     "value": 5.28,
     "currency": "USD",
     "basis": "Suggested · G+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -26016,16 +26016,16 @@
      "d": "4:15"
     }
    ],
-   "have": 3264,
-   "want": 1081,
+   "have": 3263,
+   "want": 1091,
    "discogsUrl": "https://www.discogs.com/release/5959022-Fleetwood-Mac-Fleetwood-Mac",
-   "forSale": 22,
+   "forSale": 21,
    "enriched": true,
    "price": {
     "value": 65,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -26110,15 +26110,15 @@
     }
    ],
    "have": 515,
-   "want": 125,
+   "want": 123,
    "discogsUrl": "https://www.discogs.com/release/2837479-Gordon-Lightfoot-Sundown",
-   "forSale": 7,
+   "forSale": 8,
    "enriched": true,
    "price": {
     "value": 35.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -26205,8 +26205,8 @@
      "d": ""
     }
    ],
-   "have": 1283,
-   "want": 246,
+   "have": 1282,
+   "want": 247,
    "discogsUrl": "https://www.discogs.com/release/2042920-Dean-Martin-The-Dean-Martin-Christmas-Album",
    "forSale": 1,
    "enriched": true,
@@ -26214,7 +26214,7 @@
     "value": 26.76,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -26297,7 +26297,7 @@
      "d": "2:50"
     }
    ],
-   "have": 1374,
+   "have": 1380,
    "want": 23,
    "discogsUrl": "https://www.discogs.com/release/2334141-Dean-Martin-Gentle-On-My-Mind",
    "forSale": 34,
@@ -26306,7 +26306,7 @@
     "value": 5.2,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -26451,16 +26451,16 @@
      "d": "3:41"
     }
    ],
-   "have": 2669,
-   "want": 67,
+   "have": 2678,
+   "want": 69,
    "discogsUrl": "https://www.discogs.com/release/5896684-Gordon-Lightfoot-Gords-Gold",
-   "forSale": 41,
+   "forSale": 39,
    "enriched": true,
    "price": {
     "value": 10.58,
     "currency": "USD",
     "basis": "Suggested · VG",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -26549,16 +26549,16 @@
      "d": ""
     }
    ],
-   "have": 5759,
-   "want": 225,
+   "have": 5793,
+   "want": 226,
    "discogsUrl": "https://www.discogs.com/release/1361049-Gordon-Lightfoot-If-You-Could-Read-My-Mind",
-   "forSale": 77,
+   "forSale": 72,
    "enriched": true,
    "price": {
-    "value": 55.32,
+    "value": 54.74,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -26627,16 +26627,16 @@
      "d": "10:03"
     }
    ],
-   "have": 14154,
-   "want": 2432,
+   "have": 14211,
+   "want": 2436,
    "discogsUrl": "https://www.discogs.com/release/1336190-Neil-Young-With-Crazy-Horse-Everybody-Knows-This-Is-Nowhere",
-   "forSale": 51,
+   "forSale": 48,
    "enriched": true,
    "price": {
-    "value": 203.38,
+    "value": 61.18,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -26726,16 +26726,16 @@
      "d": "1:34"
     }
    ],
-   "have": 13281,
-   "want": 1476,
+   "have": 13304,
+   "want": 1475,
    "discogsUrl": "https://www.discogs.com/release/428725-Neil-Young-After-The-Gold-Rush",
-   "forSale": 93,
+   "forSale": 92,
    "enriched": true,
    "price": {
-    "value": 35.18,
+    "value": 22.93,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -26828,7 +26828,7 @@
      "d": ""
     }
    ],
-   "have": 559,
+   "have": 560,
    "want": 21,
    "discogsUrl": "https://www.discogs.com/release/9297222-Dean-Martin-Everybody-Loves-Somebody-The-Hit-Version",
    "forSale": 8,
@@ -26837,7 +26837,7 @@
     "value": 10.01,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -26956,16 +26956,16 @@
      "d": ""
     }
    ],
-   "have": 2402,
-   "want": 180,
+   "have": 2422,
+   "want": 186,
    "discogsUrl": "https://www.discogs.com/release/20790238-Trans-Siberian-Orchestra-Christmas-Eve-And-Other-Stories",
-   "forSale": 1,
+   "forSale": 2,
    "enriched": true,
    "price": {
     "value": 71.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -27270,7 +27270,7 @@
      "d": ""
     }
    ],
-   "have": 232,
+   "have": 236,
    "want": 10,
    "discogsUrl": "https://www.discogs.com/release/9420129-Handel-London-Philharmonic-Orchestra-London-Philharmonic-Choir-Frederick-Jackson-The-Complete-Record",
    "forSale": 23,
@@ -27279,7 +27279,7 @@
     "value": 15.59,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -27460,16 +27460,16 @@
      "d": "2:13"
     }
    ],
-   "have": 12758,
+   "have": 12846,
    "want": 272,
    "discogsUrl": "https://www.discogs.com/release/762024-Various-Sgt-Peppers-Lonely-Hearts-Club-Band",
-   "forSale": 230,
+   "forSale": 223,
    "enriched": true,
    "price": {
     "value": 19.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -27589,16 +27589,16 @@
      "d": "6:28"
     }
    ],
-   "have": 5004,
-   "want": 1322,
+   "have": 5046,
+   "want": 1323,
    "discogsUrl": "https://www.discogs.com/release/1306165-John-Williams-4London-Symphony-Orchestra-Star-Wars-The-Empire-Strikes-Back",
-   "forSale": 13,
+   "forSale": 14,
    "enriched": true,
    "price": {
-    "value": 81.35,
+    "value": 80.5,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -27733,16 +27733,16 @@
      "d": "3:07"
     }
    ],
-   "have": 9826,
-   "want": 1048,
+   "have": 9920,
+   "want": 1060,
    "discogsUrl": "https://www.discogs.com/release/9825889-Bee-Gees-Bee-Gees-Greatest",
-   "forSale": 40,
+   "forSale": 38,
    "enriched": true,
    "price": {
     "value": 65,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -27815,16 +27815,16 @@
      "d": ""
     }
    ],
-   "have": 214,
+   "have": 215,
    "want": 45,
    "discogsUrl": "https://www.discogs.com/release/25413715-Brendan-Benson-Low-Key",
-   "forSale": 32,
+   "forSale": 30,
    "enriched": true,
    "price": {
-    "value": 26.96,
+    "value": 26.68,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -27897,16 +27897,16 @@
      "d": "4:35"
     }
    ],
-   "have": 40,
+   "have": 42,
    "want": 28,
    "discogsUrl": "https://www.discogs.com/release/8138149-Balafon-Marimba-Ensemble-Balafon-Marimba-Ensemble",
-   "forSale": 2,
+   "forSale": 3,
    "enriched": true,
    "price": {
     "value": 13.45,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -28079,16 +28079,16 @@
      "d": ""
     }
    ],
-   "have": 1487,
-   "want": 385,
+   "have": 1493,
+   "want": 388,
    "discogsUrl": "https://www.discogs.com/release/14694859-Ramones-Its-Alive",
-   "forSale": 18,
+   "forSale": 19,
    "enriched": true,
    "price": {
-    "value": 41.66,
+    "value": 41.13,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -28192,16 +28192,16 @@
      "d": "1:54"
     }
    ],
-   "have": 2029,
+   "have": 2033,
    "want": 417,
    "discogsUrl": "https://www.discogs.com/release/11533914-Ramones-Leave-Home",
-   "forSale": 42,
+   "forSale": 35,
    "enriched": true,
    "price": {
     "value": 21.44,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -28305,8 +28305,8 @@
      "d": "2:32"
     }
    ],
-   "have": 7632,
-   "want": 2962,
+   "have": 7646,
+   "want": 2964,
    "discogsUrl": "https://www.discogs.com/release/1292101-Ramones-Rocket-To-Russia",
    "forSale": 44,
    "enriched": true,
@@ -28314,7 +28314,7 @@
     "value": 144.53,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -28408,16 +28408,16 @@
      "d": "2:08"
     }
    ],
-   "have": 1521,
-   "want": 341,
+   "have": 1531,
+   "want": 343,
    "discogsUrl": "https://www.discogs.com/release/1168718-Ramones-End-Of-The-Century",
    "forSale": 10,
    "enriched": true,
    "price": {
-    "value": 28.06,
+    "value": 27.76,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -28521,16 +28521,16 @@
      "d": "2:09"
     }
    ],
-   "have": 11853,
-   "want": 1192,
+   "have": 11941,
+   "want": 1194,
    "discogsUrl": "https://www.discogs.com/release/11538003-Ramones-Ramones",
-   "forSale": 199,
+   "forSale": 182,
    "enriched": true,
    "price": {
-    "value": 21.66,
+    "value": 21.38,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -28615,16 +28615,16 @@
      "d": "1:59"
     }
    ],
-   "have": 2295,
-   "want": 262,
+   "have": 2310,
+   "want": 261,
    "discogsUrl": "https://www.discogs.com/release/1216117-Men-Without-Hats-Rhythm-Of-Youth",
-   "forSale": 13,
+   "forSale": 10,
    "enriched": true,
    "price": {
-    "value": 22.56,
+    "value": 25.95,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -28716,7 +28716,7 @@
     "value": 32.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -28818,7 +28818,7 @@
     "value": 11.47,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -28917,16 +28917,16 @@
      "d": "3:28"
     }
    ],
-   "have": 409,
-   "want": 416,
+   "have": 410,
+   "want": 418,
    "discogsUrl": "https://www.discogs.com/release/1340944-The-Go-Whatcha-Doin",
-   "forSale": 5,
+   "forSale": 4,
    "enriched": true,
    "price": {
-    "value": 65.69,
+    "value": 65,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -28969,16 +28969,16 @@
      "d": "2:36"
     }
    ],
-   "have": 260,
+   "have": 262,
    "want": 26,
    "discogsUrl": "https://www.discogs.com/release/7107377-Johnnie-Cash-And-The-Tennessee-Two-The-Ways-Of-A-Woman-In-Love",
-   "forSale": 30,
+   "forSale": 28,
    "enriched": true,
    "price": {
     "value": 7.07,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -29050,16 +29050,16 @@
      "d": "4:55"
     }
    ],
-   "have": 2870,
-   "want": 943,
+   "have": 2876,
+   "want": 946,
    "discogsUrl": "https://www.discogs.com/release/611503-The-Stooges-Fun-House",
-   "forSale": 17,
+   "forSale": 19,
    "enriched": true,
    "price": {
-    "value": 30.36,
+    "value": 30.04,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -29134,7 +29134,7 @@
     }
    ],
    "have": 900,
-   "want": 167,
+   "want": 169,
    "discogsUrl": "https://www.discogs.com/release/10149695-Bad-Company-3-Bad-Co",
    "forSale": 8,
    "enriched": true,
@@ -29142,7 +29142,7 @@
     "value": 23.37,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -29236,7 +29236,7 @@
      "d": ""
     }
    ],
-   "have": 208,
+   "have": 209,
    "want": 69,
    "discogsUrl": "https://www.discogs.com/release/1551831-Ko-And-The-Knockouts-Ko-And-The-Knockouts",
    "forSale": 8,
@@ -29245,7 +29245,7 @@
     "value": 16.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -29387,16 +29387,16 @@
      "d": "3:58"
     }
    ],
-   "have": 26615,
-   "want": 6707,
+   "have": 26839,
+   "want": 6846,
    "discogsUrl": "https://www.discogs.com/release/266650-Stevie-Wonder-Songs-In-The-Key-Of-Life",
-   "forSale": 91,
+   "forSale": 87,
    "enriched": true,
    "price": {
-    "value": 146.22,
+    "value": 155.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -29441,15 +29441,15 @@
     }
    ],
    "have": 200,
-   "want": 41,
+   "want": 42,
    "discogsUrl": "https://www.discogs.com/release/6395694-Ben-Kweller-It-Aint-Christmas-Yet-",
-   "forSale": 7,
+   "forSale": 6,
    "enriched": true,
    "price": {
     "value": 6.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -29523,16 +29523,16 @@
      "d": "3:01"
     }
    ],
-   "have": 438,
+   "have": 441,
    "want": 114,
    "discogsUrl": "https://www.discogs.com/release/16422564-Ben-Kweller-Circuit-Boredom",
    "forSale": 4,
    "enriched": true,
    "price": {
-    "value": 51.86,
+    "value": 51.32,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -29612,7 +29612,7 @@
     "value": 14.27,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -29696,16 +29696,16 @@
      "d": "3:51"
     }
    ],
-   "have": 7533,
-   "want": 1157,
+   "have": 7553,
+   "want": 1153,
    "discogsUrl": "https://www.discogs.com/release/2543107-The-Raconteurs-Broken-Boy-Soldiers",
-   "forSale": 31,
+   "forSale": 29,
    "enriched": true,
    "price": {
     "value": 29.24,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -29944,16 +29944,16 @@
      "d": ""
     }
    ],
-   "have": 3004,
-   "want": 196,
+   "have": 3027,
+   "want": 197,
    "discogsUrl": "https://www.discogs.com/release/33719535-The-White-Stripes-Get-Behind-Me-Satan-XX",
-   "forSale": 20,
+   "forSale": 23,
    "enriched": true,
    "price": {
-    "value": 103.72,
+    "value": 102.63,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -30068,16 +30068,16 @@
      "d": "0:44"
     }
    ],
-   "have": 39827,
-   "want": 6630,
+   "have": 39926,
+   "want": 6637,
    "discogsUrl": "https://www.discogs.com/release/5764967-Jack-White-2-Lazaretto",
-   "forSale": 111,
+   "forSale": 119,
    "enriched": true,
    "price": {
-    "value": 32.55,
+    "value": 34,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -30176,16 +30176,16 @@
      "d": "4:22"
     }
    ],
-   "have": 9921,
-   "want": 1448,
+   "have": 9945,
+   "want": 1451,
    "discogsUrl": "https://www.discogs.com/release/9397902-The-White-Stripes-Get-Behind-Me-Satan",
-   "forSale": 68,
+   "forSale": 67,
    "enriched": true,
    "price": {
-    "value": 26.13,
+    "value": 25.86,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -30350,16 +30350,16 @@
      "d": "2:35"
     }
    ],
-   "have": 13205,
-   "want": 1003,
+   "have": 13220,
+   "want": 1005,
    "discogsUrl": "https://www.discogs.com/release/9017932-Jack-White-2-Acoustic-Recordings-1998-2016",
-   "forSale": 117,
+   "forSale": 107,
    "enriched": true,
    "price": {
-    "value": 26.48,
+    "value": 33.9,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -30459,16 +30459,16 @@
      "d": "3:00"
     }
    ],
-   "have": 2876,
-   "want": 718,
+   "have": 2879,
+   "want": 722,
    "discogsUrl": "https://www.discogs.com/release/12839822-The-White-Stripes-Icky-Thump",
-   "forSale": 18,
+   "forSale": 16,
    "enriched": true,
    "price": {
     "value": 25.99,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -30509,8 +30509,8 @@
      "d": ""
     }
    ],
-   "have": 331,
-   "want": 24,
+   "have": 333,
+   "want": 25,
    "discogsUrl": "https://www.discogs.com/release/15811523-The-Go-Studio-Outtakes",
    "forSale": 10,
    "enriched": true,
@@ -30518,7 +30518,7 @@
     "value": 3.82,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -30841,16 +30841,16 @@
      "d": ""
     }
    ],
-   "have": 4555,
-   "want": 910,
+   "have": 4564,
+   "want": 912,
    "discogsUrl": "https://www.discogs.com/release/14522687-The-White-Stripes-The-White-Stripes-XX",
-   "forSale": 29,
+   "forSale": 27,
    "enriched": true,
    "price": {
-    "value": 103.72,
+    "value": 102.63,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -30940,16 +30940,16 @@
      "d": ""
     }
    ],
-   "have": 552,
+   "have": 554,
    "want": 38,
    "discogsUrl": "https://www.discogs.com/release/15180721-Brendan-Benson-Dear-Life",
-   "forSale": 48,
+   "forSale": 40,
    "enriched": true,
    "price": {
-    "value": 14.52,
+    "value": 14.37,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -31277,16 +31277,16 @@
      "d": ""
     }
    ],
-   "have": 4240,
-   "want": 726,
+   "have": 4253,
+   "want": 727,
    "discogsUrl": "https://www.discogs.com/release/15625497-The-White-Stripes-De-Stijl-XX",
-   "forSale": 27,
+   "forSale": 23,
    "enriched": true,
    "price": {
-    "value": 72.5,
+    "value": 71.58,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -31515,16 +31515,16 @@
      "d": ""
     }
    ],
-   "have": 5000,
-   "want": 647,
+   "have": 5010,
+   "want": 645,
    "discogsUrl": "https://www.discogs.com/release/16502601-The-White-Stripes-Aside-From-That-And-Besides-This-The-White-Stripes-Greatest-Hits",
-   "forSale": 37,
+   "forSale": 36,
    "enriched": true,
    "price": {
-    "value": 86.44,
+    "value": 85.53,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -31818,16 +31818,16 @@
      "d": "1:01"
     }
    ],
-   "have": 4748,
-   "want": 499,
+   "have": 4762,
+   "want": 501,
    "discogsUrl": "https://www.discogs.com/release/19324114-The-White-Stripes-White-Blood-Cells-XX",
-   "forSale": 37,
+   "forSale": 38,
    "enriched": true,
    "price": {
-    "value": 67.5,
+    "value": 66.65,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -31920,16 +31920,16 @@
      "d": "3:41"
     }
    ],
-   "have": 10854,
-   "want": 384,
+   "have": 10883,
+   "want": 385,
    "discogsUrl": "https://www.discogs.com/release/22766498-Jack-White-2-Fear-Of-The-Dawn",
-   "forSale": 197,
+   "forSale": 194,
    "enriched": true,
    "price": {
-    "value": 21.85,
+    "value": 21.62,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -32029,16 +32029,16 @@
      "d": ""
     }
    ],
-   "have": 11123,
-   "want": 1302,
+   "have": 11150,
+   "want": 1308,
    "discogsUrl": "https://www.discogs.com/release/2585754-The-White-Stripes-De-Stijl",
-   "forSale": 58,
+   "forSale": 53,
    "enriched": true,
    "price": {
     "value": 19.83,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -32085,16 +32085,16 @@
      "d": "3:29"
     }
    ],
-   "have": 2599,
-   "want": 189,
+   "have": 2612,
+   "want": 190,
    "discogsUrl": "https://www.discogs.com/release/3278082-The-White-Stripes-Merry-Christmas-From",
-   "forSale": 36,
+   "forSale": 38,
    "enriched": true,
    "price": {
-    "value": 8.75,
+    "value": 8.64,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -32200,16 +32200,16 @@
      "d": "2:42"
     }
    ],
-   "have": 13867,
-   "want": 4186,
+   "have": 13899,
+   "want": 4200,
    "discogsUrl": "https://www.discogs.com/release/4881115-The-White-Stripes-Elephant",
-   "forSale": 43,
+   "forSale": 40,
    "enriched": true,
    "price": {
-    "value": 58.78,
+    "value": 58.16,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -32313,10 +32313,10 @@
    "forSale": 6,
    "enriched": true,
    "price": {
-    "value": 37.5,
+    "value": 37.03,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -32560,16 +32560,16 @@
      "d": ""
     }
    ],
-   "have": 4494,
+   "have": 4502,
    "want": 409,
    "discogsUrl": "https://www.discogs.com/release/20220169-Bob-Dylan-Springtime-In-New-York-The-Bootleg-Series-Vol-16-19801985",
-   "forSale": 74,
+   "forSale": 72,
    "enriched": true,
    "price": {
-    "value": 100,
+    "value": 98.73,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -32762,16 +32762,16 @@
      "d": "1:24"
     }
    ],
-   "have": 4037,
+   "have": 4045,
    "want": 333,
    "discogsUrl": "https://www.discogs.com/release/16002260-Johnny-Cash-A-Night-To-Remember",
    "forSale": 50,
    "enriched": true,
    "price": {
-    "value": 37.5,
+    "value": 37.03,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -33006,16 +33006,16 @@
      "d": "0:43"
     }
    ],
-   "have": 3234,
+   "have": 3243,
    "want": 175,
    "discogsUrl": "https://www.discogs.com/release/22852376-Carole-King-Home-Again",
-   "forSale": 85,
+   "forSale": 86,
    "enriched": true,
    "price": {
-    "value": 33.19,
+    "value": 32.84,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -33116,16 +33116,16 @@
      "d": "2:24"
     }
    ],
-   "have": 4879,
-   "want": 563,
+   "have": 4890,
+   "want": 564,
    "discogsUrl": "https://www.discogs.com/release/13786871-The-Raconteurs-Help-Us-Stranger",
-   "forSale": 33,
+   "forSale": 30,
    "enriched": true,
    "price": {
-    "value": 35.75,
+    "value": 74.04,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -33346,16 +33346,16 @@
      "d": ""
     }
    ],
-   "have": 5238,
-   "want": 514,
+   "have": 5250,
+   "want": 516,
    "discogsUrl": "https://www.discogs.com/release/18083350-Jack-White-2-Live-At-The-Masonic-Temple",
-   "forSale": 45,
+   "forSale": 40,
    "enriched": true,
    "price": {
-    "value": 71.67,
+    "value": 70.76,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -33443,16 +33443,16 @@
      "d": "4:35"
     }
    ],
-   "have": 7844,
-   "want": 334,
+   "have": 7871,
+   "want": 336,
    "discogsUrl": "https://www.discogs.com/release/23886431-Jack-White-2-Entering-Heaven-Alive",
-   "forSale": 128,
+   "forSale": 122,
    "enriched": true,
    "price": {
-    "value": 20.47,
+    "value": 20.25,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -33597,16 +33597,16 @@
      "d": ""
     }
    ],
-   "have": 4366,
-   "want": 793,
+   "have": 4375,
+   "want": 795,
    "discogsUrl": "https://www.discogs.com/release/26638097-The-White-Stripes-Elephant-XX",
    "forSale": 34,
    "enriched": true,
    "price": {
-    "value": 69.14,
+    "value": 68.41,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -33720,16 +33720,16 @@
      "d": ""
     }
    ],
-   "have": 12407,
-   "want": 1979,
+   "have": 12438,
+   "want": 1989,
    "discogsUrl": "https://www.discogs.com/release/2595680-The-White-Stripes-White-Blood-Cells",
-   "forSale": 37,
+   "forSale": 36,
    "enriched": true,
    "price": {
-    "value": 33.33,
+    "value": 32.91,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -33850,16 +33850,16 @@
      "d": ""
     }
    ],
-   "have": 9668,
-   "want": 1397,
+   "have": 9684,
+   "want": 1404,
    "discogsUrl": "https://www.discogs.com/release/2577503-The-White-Stripes-The-White-Stripes",
-   "forSale": 40,
+   "forSale": 36,
    "enriched": true,
    "price": {
-    "value": 21.57,
+    "value": 21.35,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -34044,16 +34044,16 @@
      "d": "2:30"
     }
    ],
-   "have": 3129,
-   "want": 414,
+   "have": 3134,
+   "want": 416,
    "discogsUrl": "https://www.discogs.com/release/8368019-Jack-White-The-Bricks-Two-Star-Tabernacle-The-Go-Live-At-The-Gold-Dollar",
-   "forSale": 31,
+   "forSale": 32,
    "enriched": true,
    "price": {
-    "value": 86.44,
+    "value": 85.53,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -34223,16 +34223,16 @@
      "d": "3:45"
     }
    ],
-   "have": 3844,
-   "want": 230,
+   "have": 3852,
+   "want": 232,
    "discogsUrl": "https://www.discogs.com/release/14115446-The-Go-Whatcha-Doin-20th-Anniversary-Remix-Redux",
-   "forSale": 55,
+   "forSale": 57,
    "enriched": true,
    "price": {
-    "value": 34.57,
+    "value": 34.21,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -34608,16 +34608,16 @@
      "d": ""
     }
    ],
-   "have": 4369,
-   "want": 394,
+   "have": 4383,
+   "want": 398,
    "discogsUrl": "https://www.discogs.com/release/21360979-The-White-Stripes-Live-At-The-Detroit-Institute-Of-Arts",
-   "forSale": 51,
+   "forSale": 49,
    "enriched": true,
    "price": {
-    "value": 62.5,
+    "value": 61.71,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -34711,16 +34711,16 @@
      "d": "3:43"
     }
    ],
-   "have": 73,
-   "want": 120,
+   "have": 74,
+   "want": 125,
    "discogsUrl": "https://www.discogs.com/release/8007801-Shawn-Lees-Ping-Pong-Orchestra-A-Very-Ping-Pong-Christmas-Funky-Treats-From-Santas-Bag",
    "forSale": 1,
    "enriched": true,
    "price": {
-    "value": 22.1,
+    "value": 21.97,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -34804,16 +34804,16 @@
      "d": "2:23"
     }
    ],
-   "have": 2137,
-   "want": 337,
+   "have": 2146,
+   "want": 339,
    "discogsUrl": "https://www.discogs.com/release/3577955-George-Harrison-Early-Takes-Volume-1",
-   "forSale": 29,
+   "forSale": 27,
    "enriched": true,
    "price": {
-    "value": 34.57,
+    "value": 34.21,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -34856,16 +34856,16 @@
      "d": "3:35"
     }
    ],
-   "have": 818,
+   "have": 821,
    "want": 24,
    "discogsUrl": "https://www.discogs.com/release/1325088-Neil-Diamond-Cracklin-Rosie",
-   "forSale": 73,
+   "forSale": 75,
    "enriched": true,
    "price": {
     "value": 3.89,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -34953,8 +34953,8 @@
      "d": "3:03"
     }
    ],
-   "have": 1567,
-   "want": 53,
+   "have": 1576,
+   "want": 54,
    "discogsUrl": "https://www.discogs.com/release/8430440-Kenny-Rogers-The-Gambler",
    "forSale": 36,
    "enriched": true,
@@ -34962,7 +34962,7 @@
     "value": 7.65,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -35041,16 +35041,16 @@
      "d": "4:05"
     }
    ],
-   "have": 2182,
+   "have": 2188,
    "want": 61,
    "discogsUrl": "https://www.discogs.com/release/4997885-Electric-Light-Orchestra-Olé-ELO",
-   "forSale": 33,
+   "forSale": 32,
    "enriched": true,
    "price": {
-    "value": 11.35,
+    "value": 11.42,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -35145,16 +35145,16 @@
      "d": "2:00"
     }
    ],
-   "have": 738,
-   "want": 211,
+   "have": 741,
+   "want": 213,
    "discogsUrl": "https://www.discogs.com/release/11230877-The-Beatles-A-Hard-Days-Night-Original-Motion-Picture-Sound-Track",
-   "forSale": 11,
+   "forSale": 10,
    "enriched": true,
    "price": {
     "value": 53.49,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -35247,16 +35247,16 @@
      "d": "2:48"
     }
    ],
-   "have": 458,
+   "have": 459,
    "want": 12,
    "discogsUrl": "https://www.discogs.com/release/3793830-Gordon-Lightfoot-A-Lightfoot-Collection-The-Best-Of-Gordon-Lightfoot-Vol-3",
-   "forSale": 28,
+   "forSale": 29,
    "enriched": true,
    "price": {
     "value": 4.5,
     "currency": "USD",
     "basis": "Suggested · VG",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -35301,7 +35301,7 @@
     }
    ],
    "have": 142,
-   "want": 18,
+   "want": 19,
    "discogsUrl": "https://www.discogs.com/release/5955121-Electric-Light-Orchestra-Do-Ya",
    "forSale": 17,
    "enriched": true,
@@ -35309,7 +35309,7 @@
     "value": 4.57,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -35389,16 +35389,16 @@
      "d": "5:34"
     }
    ],
-   "have": 1632,
-   "want": 231,
+   "have": 1635,
+   "want": 232,
    "discogsUrl": "https://www.discogs.com/release/14786742-Electric-Light-Orchestra-A-New-World-Record",
-   "forSale": 35,
+   "forSale": 34,
    "enriched": true,
    "price": {
     "value": 22.94,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -35488,16 +35488,16 @@
      "d": "7:40"
     }
    ],
-   "have": 1081,
-   "want": 1053,
+   "have": 1082,
+   "want": 1058,
    "discogsUrl": "https://www.discogs.com/release/14341581-The-Velvet-Underground-Nico-3-The-Velvet-Underground-Nico",
    "forSale": 5,
    "enriched": true,
    "price": {
-    "value": 37.49,
+    "value": 40.32,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -35570,8 +35570,8 @@
      "d": ""
     }
    ],
-   "have": 291,
-   "want": 125,
+   "have": 292,
+   "want": 126,
    "discogsUrl": "https://www.discogs.com/release/5045474-Dizzy-Gillespie-Have-Trumpet-Will-Excite",
    "forSale": 1,
    "enriched": true,
@@ -35579,7 +35579,7 @@
     "value": 6.44,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -35674,7 +35674,7 @@
      "d": "2:18"
     }
    ],
-   "have": 281,
+   "have": 282,
    "want": 23,
    "discogsUrl": "https://www.discogs.com/release/6161618-The-Righteous-Brothers-Soul-Inspiration",
    "forSale": 20,
@@ -35683,7 +35683,7 @@
     "value": 6.87,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -35747,7 +35747,7 @@
     "value": 25.99,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -35847,16 +35847,16 @@
      "d": "3:41"
     }
    ],
-   "have": 2301,
-   "want": 155,
+   "have": 2311,
+   "want": 159,
    "discogsUrl": "https://www.discogs.com/release/743520-Mason-Williams-The-Mason-Williams-Phonograph-Record",
-   "forSale": 110,
+   "forSale": 108,
    "enriched": true,
    "price": {
-    "value": 17.94,
+    "value": 17.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -35954,8 +35954,8 @@
      "d": "2:13"
     }
    ],
-   "have": 4520,
-   "want": 64,
+   "have": 4525,
+   "want": 66,
    "discogsUrl": "https://www.discogs.com/release/7497714-The-Association-2-Greatest-Hits",
    "forSale": 97,
    "enriched": true,
@@ -35963,7 +35963,7 @@
     "value": 44.84,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -36057,16 +36057,16 @@
      "d": ""
     }
    ],
-   "have": 723,
-   "want": 25,
+   "have": 726,
+   "want": 24,
    "discogsUrl": "https://www.discogs.com/release/2650195-Petula-Clark-The-Other-Mans-Grass-Is-Always-Greener",
-   "forSale": 106,
+   "forSale": 108,
    "enriched": true,
    "price": {
     "value": 10.69,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -36146,16 +36146,16 @@
      "d": "4:58"
     }
    ],
-   "have": 9559,
-   "want": 310,
+   "have": 9606,
+   "want": 313,
    "discogsUrl": "https://www.discogs.com/release/814070-Gary-Wright-The-Dream-Weaver",
-   "forSale": 210,
+   "forSale": 207,
    "enriched": true,
    "price": {
     "value": 30.88,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -36245,16 +36245,16 @@
      "d": "4:56"
     }
    ],
-   "have": 20126,
-   "want": 548,
+   "have": 20252,
+   "want": 553,
    "discogsUrl": "https://www.discogs.com/release/2072210-The-Doobie-Brothers-Best-Of-The-Doobies",
-   "forSale": 52,
+   "forSale": 48,
    "enriched": true,
    "price": {
-    "value": 22.75,
+    "value": 25.99,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -36343,16 +36343,16 @@
      "d": "4:51"
     }
    ],
-   "have": 4408,
-   "want": 1501,
+   "have": 4433,
+   "want": 1514,
    "discogsUrl": "https://www.discogs.com/release/7943027-Fleetwood-Mac-Rumours",
-   "forSale": 61,
+   "forSale": 58,
    "enriched": true,
    "price": {
     "value": 45.88,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -36452,8 +36452,8 @@
      "d": "3:22"
     }
    ],
-   "have": 1613,
-   "want": 31,
+   "have": 1619,
+   "want": 30,
    "discogsUrl": "https://www.discogs.com/release/2224560-Peter-Paul-And-Mary-The-Best-Of-Peter-Paul-And-Mary-Ten-Years-Together",
    "forSale": 32,
    "enriched": true,
@@ -36461,7 +36461,7 @@
     "value": 22.75,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -36540,16 +36540,16 @@
      "d": "3:18"
     }
    ],
-   "have": 7861,
+   "have": 7952,
    "want": 564,
    "discogsUrl": "https://www.discogs.com/release/6868801-Van-Halen-1984",
-   "forSale": 38,
+   "forSale": 37,
    "enriched": true,
    "price": {
     "value": 22.41,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -36593,16 +36593,16 @@
      "d": "3:03"
     }
    ],
-   "have": 1456,
-   "want": 309,
+   "have": 1457,
+   "want": 310,
    "discogsUrl": "https://www.discogs.com/release/1474176-America-2-A-Horse-With-No-Name",
-   "forSale": 49,
+   "forSale": 52,
    "enriched": true,
    "price": {
     "value": 13,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -36706,16 +36706,16 @@
      "d": ""
     }
    ],
-   "have": 7400,
-   "want": 1820,
+   "have": 7425,
+   "want": 1821,
    "discogsUrl": "https://www.discogs.com/release/1303295-The-Raconteurs-Consolers-Of-The-Lonely",
-   "forSale": 30,
+   "forSale": 25,
    "enriched": true,
    "price": {
-    "value": 38.03,
+    "value": 37.62,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -36780,16 +36780,16 @@
      "d": "7:40"
     }
    ],
-   "have": 7639,
-   "want": 744,
+   "have": 7647,
+   "want": 746,
    "discogsUrl": "https://www.discogs.com/release/625713-The-Time-Ice-Cream-Castle",
-   "forSale": 91,
+   "forSale": 92,
    "enriched": true,
    "price": {
     "value": 16.82,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -36863,16 +36863,16 @@
      "d": "6:15"
     }
    ],
-   "have": 1398,
-   "want": 1654,
+   "have": 1399,
+   "want": 1660,
    "discogsUrl": "https://www.discogs.com/release/6936295-Black-Sabbath-Paranoid",
-   "forSale": 2,
+   "forSale": 3,
    "enriched": true,
    "price": {
     "value": 53.53,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -36957,16 +36957,16 @@
      "d": "4:12"
     }
    ],
-   "have": 9182,
-   "want": 419,
+   "have": 9210,
+   "want": 423,
    "discogsUrl": "https://www.discogs.com/release/759701-Chicago-2-Chicago-17",
-   "forSale": 108,
+   "forSale": 107,
    "enriched": true,
    "price": {
     "value": 7.22,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -37250,16 +37250,16 @@
      "d": "4:32"
     }
    ],
-   "have": 4834,
-   "want": 342,
+   "have": 4854,
+   "want": 341,
    "discogsUrl": "https://www.discogs.com/release/512289-Various-Superstars-Of-The-70s",
    "forSale": 16,
    "enriched": true,
    "price": {
-    "value": 47.52,
+    "value": 47.02,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -37361,7 +37361,7 @@
     "value": 5.99,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   },
   {
@@ -37498,10 +37498,10 @@
      "d": ""
     }
    ],
-   "have": 706,
-   "want": 26,
+   "have": 1309,
+   "want": 55,
    "discogsUrl": "https://www.discogs.com/release/39283580-The-Raconteurs-Broken-Boy-Soldiers-XX",
-   "forSale": 19,
+   "forSale": 28,
    "matrix": [
     "TMR1189 A TMM TMP WAR TAKE A SIP OF WATER · Side A runout",
     "TMR1189 B TMM TMP WAR MIDDLE OF THE SONG · Side B runout",
@@ -37518,10 +37518,10 @@
    "sleeveCondition": "Near Mint (NM or M-)",
    "rating": null,
    "price": {
-    "value": 81.73,
+    "value": 80.7,
     "currency": "USD",
     "basis": "Suggested · NM or M-",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    },
    "id": "d39283580-1"
   }

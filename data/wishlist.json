@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:42:09.994Z",
+ "updated": "2027-01-01T17:37:00.242Z",
  "items": [
   {
    "releaseId": 35175349,
@@ -59,10 +59,10 @@
      "d": "6:47"
     }
    ],
-   "have": 2656,
-   "want": 2211,
+   "have": 2837,
+   "want": 2253,
    "discogsUrl": "https://www.discogs.com/release/35175349-Casiopea-Mint-Jams",
-   "forSale": 27,
+   "forSale": 29,
    "matrix": [
     "MHJL-185-A BG 1 (17) ¤ ¤ · Runout Side A",
     "MHJL-185-B BG 1 (18) ¤ ¤ · Runout Side B"
@@ -70,12 +70,12 @@
    "enriched": true,
    "dateAdded": "2026-12-20",
    "notes": "",
-   "lowest": 39.99,
+   "lowest": 47.36,
    "price": {
-    "value": 58.49,
+    "value": 54.05,
     "currency": "USD",
     "basis": "Suggested · VG+",
-    "updated": "2026-12-21"
+    "updated": "2027-01-01"
    },
    "id": "w35175349"
   }
