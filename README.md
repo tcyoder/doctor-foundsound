@@ -28,3 +28,12 @@ In Vercel, open the project, then Settings → Environment Variables, add these 
 - `EDIT_KEY`: any phrase you like. You type it once on your phone to unlock adding. If you forget it, look it up here.
 
 Records you add are saved as commits to `data/`, so every change has history and can be undone.
+
+## Listening
+
+The Listening tab charts Apple Music plays from January 1, 2027 on. FastScrobbler on the iPhone sends plays to Last.fm, and `api/listening.js` reads them from there one month at a time. To connect it, add these in Vercel and redeploy:
+
+- `LASTFM_API_KEY`: a free key from last.fm/api/account/create
+- `LASTFM_USER`: your Last.fm username
+
+Anyone with the site's address can see this tab, including recent plays.

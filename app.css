@@ -311,3 +311,43 @@ button.link { background: none; }
 .btn svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .row .mosaic.blank svg { width: 22px; height: 22px; }
 .row .mosaic { min-height: 52px; max-height: 52px; }
+
+/* ---------- Listening ---------- */
+.tabs a { min-width: 56px; }
+.listening .chips { padding-top: 6px; padding-bottom: 6px; }
+.listening .sub a, .listening .hint a, .listening .steps a { color: var(--accent); }
+.panel { margin: 0 18px; background: var(--surface); border-radius: var(--radius); padding: 14px 16px; }
+.readout { font-size: 13.5px; font-weight: 600; min-height: 20px; margin-bottom: 12px; }
+.plot { position: relative; height: 140px; padding-left: 34px; }
+.grid-y { position: absolute; inset: 0; }
+.grid-y span { position: absolute; left: 0; right: 0; height: 0; line-height: 0; border-top: 1px solid var(--line); font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.grid-y span { border: 0; } .grid-y span::after { content: ''; position: absolute; left: 34px; right: 0; top: 0; border-top: 1px solid var(--line); }
+.grid-y span:nth-child(1) { top: 0; } .grid-y span:nth-child(2) { top: 50%; } .grid-y span:nth-child(3) { top: 100%; }
+.cols { position: relative; height: 100%; display: flex; }
+.cols button { flex: 1; min-width: 0; height: 100%; display: flex; align-items: flex-end; justify-content: center; padding: 0 1px; }
+.cols i { display: block; width: 100%; max-width: 24px; background: var(--accent); border-radius: 4px 4px 0 0; }
+.cols .picked i { background: #ffd08a; }
+.axis { display: flex; justify-content: space-between; padding: 8px 0 0 34px; font-size: 11px; color: var(--muted); }
+.axis.each span { flex: 1; text-align: center; }
+.clock { display: grid; grid-template-columns: 30px repeat(8, 1fr); gap: 2px; align-items: center; font-size: 11px; color: var(--muted); }
+.clock button { height: 24px; border-radius: 4px; background: color-mix(in oklab, var(--accent) var(--heat), var(--surface-2)); }
+.clock .picked { outline: 2px solid var(--text); outline-offset: -1px; }
+.clock .hr { text-align: center; padding-top: 4px; }
+.scale { display: flex; align-items: center; gap: 8px; justify-content: flex-end; margin-top: 10px; font-size: 11px; color: var(--muted); }
+.scale i { width: 70px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, var(--surface-2), var(--accent)); }
+.listening .hint { color: var(--muted); font-size: 12.5px; margin: 10px 0 0; padding: 0; text-align: left; } .listening .hint.out { margin: 12px 20px 0; }
+.listening .cover.ph { position: relative; } .listening .cover.ph img { position: absolute; inset: 0; } .nowplaying .cover.ph .pt { font-size: 8px; } .nowplaying .cover.ph .pa { display: none; }
+.numbers { margin-top: 12px; font-size: 12.5px; color: var(--muted); }
+.numbers summary { cursor: pointer; padding: 4px 0; }
+.numbers table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.numbers th, .numbers td { text-align: right; padding: 4px 0; font-weight: 400; border-top: 1px solid var(--line); } .numbers th:first-child { text-align: left; }
+.nowplaying { display: flex; align-items: center; gap: 12px; margin: 6px 18px 8px; padding: 10px; border-radius: var(--radius); background: linear-gradient(135deg, #2e2218, #1e1712); border: 1px solid var(--line); }
+.nowplaying .cover { width: 56px; flex: none; } .nowplaying .mid { flex: 1; min-width: 0; }
+.nowplaying .t, .nowplaying .a { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .nowplaying .t { font-weight: 600; margin-top: 3px; } .nowplaying .a { color: var(--muted); font-size: 13px; }
+.eq { display: flex; gap: 3px; align-items: flex-end; height: 18px; padding-right: 6px; }
+.eq i { width: 3px; height: 100%; background: var(--accent); border-radius: 2px; transform-origin: bottom; animation: eq 1s ease-in-out infinite alternate; } .eq i:nth-child(2) { animation-delay: -.6s; } .eq i:nth-child(3) { animation-delay: -.3s; }
+@keyframes eq { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .eq i { animation: none; transform: scaleY(.6); } }
+.want { display: inline-block; color: var(--accent); font-weight: 600; padding: 10px 0 10px 10px; }
+.notice { margin: 6px 18px 8px; padding: 12px 14px; border-radius: 12px; background: rgba(208,88,63,.16); font-size: 13.5px; } .notice button { font-weight: 600; text-decoration: underline; padding: 4px; }
+.listening .steps { display: block; font-size: 15px; margin: 0 18px; padding: 16px 18px 16px 36px; background: var(--surface); border-radius: var(--radius); line-height: 1.6; } .listening .steps code { font-family: var(--mono); font-size: 13px; }
