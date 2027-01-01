@@ -31,9 +31,8 @@ Records you add are saved as commits to `data/`, so every change has history and
 
 ## Listening
 
-The Listening tab charts Apple Music plays from January 1, 2027 on. FastScrobbler on the iPhone sends plays to Last.fm, and `api/listening.js` reads them from there one month at a time. To connect it, add these in Vercel and redeploy:
+The Listening tab charts Apple Music plays from January 1, 2027 on. FastScrobbler on the iPhone sends plays to ListenBrainz (free), and `api/listening.js` reads them from there one month at a time. To connect it, add this in Vercel and redeploy:
 
-- `LASTFM_API_KEY`: a free key from last.fm/api/account/create
-- `LASTFM_USER`: your Last.fm username
+- `LISTENBRAINZ_USER`: your ListenBrainz username. No key is needed.
 
 Anyone with the site's address can see this tab, including recent plays.

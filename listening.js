@@ -1,4 +1,4 @@
-// Listening: what gets played on Apple Music, scrobbled to Last.fm, from January 1, 2027.
+// Listening: what gets played on Apple Music, scrobbled to ListenBrainz, from January 1, 2027.
 let C; // shared helpers from app.js
 export function setupListening(ctx) { C = ctx; }
 
@@ -164,10 +164,10 @@ const head = (sub) => `<header class="top">${C.labButton()}<div class="labs">VIN
 
 function setupScreen() {
   return `${head('The antenna is not connected yet')}
-    <div class="empty"><h3>Connect Last.fm</h3><div class="quote">“BOYS — I hear NOTHING. Attach the antenna.”<br>-DOCTOR FOUNDSOUND</div></div>
-    <ol class="steps"><li>Get a free API key at <a href="https://www.last.fm/api/account/create" target="_blank" rel="noopener">last.fm/api/account/create</a>.</li>
-      <li>In Vercel, open this project, then Settings, then Environment Variables.</li>
-      <li>Add <code>LASTFM_API_KEY</code> (the key) and <code>LASTFM_USER</code> (your Last.fm username).</li><li>Redeploy.</li></ol>`;
+    <div class="empty"><h3>Connect ListenBrainz</h3><div class="quote">“BOYS — I hear NOTHING. Attach the antenna.”<br>-DOCTOR FOUNDSOUND</div></div>
+    <ol class="steps"><li>Make a free account at <a href="https://listenbrainz.org" target="_blank" rel="noopener">listenbrainz.org</a>.</li>
+      <li>Connect it in FastScrobbler.</li>
+      <li>In Vercel, open this project, then Settings, then Environment Variables. Add <code>LISTENBRAINZ_USER</code> (your username).</li><li>Redeploy.</li></ol>`;
 }
 
 function body() {
@@ -200,7 +200,7 @@ function body() {
     ${hunt.length ? `<div class="list">${hunt.map((a) => item(a, a.artist, C.state.editor ? `<a class="want" href="#/add?to=wishlist&q=${encodeURIComponent(`${a.artist} ${a.name}`)}" data-want aria-label="Find ${e(a.name)} for the wish list">+ Wish list</a>` : count(a.n))).join('')}</div>` : '<p class="hint out">Albums you don’t own show up here after five plays.</p>'}
     ${shelfPlays ? `<p class="hint out">${Math.round((shelfPlays / S.list.length) * 100)}% of these plays came from albums you own on vinyl.</p>` : ''}
     <div class="section-h">Latest plays</div><div class="list">${S.all.slice(0, 12).map((p) => item({ name: p[2], artist: p[1], art: p[4] }, p[1], ago(p[0]))).join('')}</div>
-    <p class="hint out">Play data from <a href="https://www.last.fm" target="_blank" rel="noopener">Last.fm</a>.</p>`;
+    <p class="hint out">Play data from <a href="https://listenbrainz.org" target="_blank" rel="noopener">ListenBrainz</a>.</p>`;
 }
 
 const showing = () => C.state.tab === 'listening';
