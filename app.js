@@ -87,9 +87,9 @@ function cover(r, { badge = true } = {}) {
   if (src) return `<div class="cover">${b}<img src="${esc(src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.replaceWith(window.__ph(this.parentNode.dataset.id))"></div>`.replace('class="cover"', `class="cover" data-id="${esc(r.id)}"`);
   return placeholder(r, b);
 }
+const sleeve = (artist, title) => `background:linear-gradient(160deg, rgba(255,255,255,.10), rgba(0,0,0,.38)), ${COLORS[hash(artist + title) % COLORS.length]}`;
 function placeholder(r, b = '') {
-  const c = COLORS[hash(r.artist + r.title) % COLORS.length];
-  return `<div class="cover ph" style="background:linear-gradient(160deg, rgba(255,255,255,.10), rgba(0,0,0,.38)), ${c}">${b}<div class="pt">${esc(r.title)}</div><div class="pa">${esc(r.artist)}</div></div>`;
+  return `<div class="cover ph" style="${sleeve(r.artist, r.title)}">${b}<div class="pt">${esc(r.title)}</div><div class="pa">${esc(r.artist)}</div></div>`;
 }
 window.__ph = (id) => { const t = document.createElement('div'); t.innerHTML = placeholder(state.byId.get(id)); return t.firstChild; };
 
@@ -309,7 +309,7 @@ document.addEventListener('click', (e) => {
 });
 
 const rerenderTab = () => { const t = state.tab; state.tab = null; showTab(t); };
-const tabHash = () => (state.tab?.startsWith('list:') ? `#/list/${state.tab.slice(5)}` : { shelf: '#/', wishlist: '#/wishlist', stats: '#/stats', lists: '#/lists' }[state.tab || 'shelf']);
+const tabHash = () => (state.tab?.startsWith('list:') ? `#/list/${state.tab.slice(5)}` : { shelf: '#/', wishlist: '#/wishlist', stats: '#/stats', lists: '#/lists', listening: '#/listening' }[state.tab || 'shelf']);
 function route() {
   const h = location.hash || '#/';
   if (h.startsWith('#/r/')) {
@@ -323,7 +323,7 @@ function route() {
   }
   closeSheet();
   if (h.startsWith('#/list/')) return showTab('list:' + decodeURIComponent(h.slice(7)));
-  showTab(h === '#/wishlist' ? 'wishlist' : h === '#/stats' ? 'stats' : h === '#/lists' ? 'lists' : 'shelf');
+  showTab(h === '#/wishlist' ? 'wishlist' : h === '#/stats' ? 'stats' : h === '#/lists' ? 'lists' : h === '#/listening' ? 'listening' : 'shelf');
 }
 function showTab(tab) {
   document.querySelectorAll('.tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === tab.split(':')[0].replace(/^list$/, 'lists')));
@@ -331,14 +331,16 @@ function showTab(tab) {
   const prev = state.tab;
   state.tab = tab;
   if (tab.startsWith('list:')) renderListPage(tab.slice(5));
-  else ({ shelf: renderShelf, wishlist: renderWishlist, stats: renderStats, lists: renderLists })[tab]();
+  else ({ shelf: renderShelf, wishlist: renderWishlist, stats: renderStats, lists: renderLists, listening: renderListening })[tab]();
   if (prev) window.scrollTo(0, 0);
 }
 
 import { labButton, fab, openLab, openAdd, toast, setup } from './add.js';
 import { renderLists, renderListPage, listsFor, setupLists } from './lists.js';
+import { renderListening, setupListening } from './listening.js';
 setup({ state, $, esc, money, cover, placeholder, sections, showSheet, closeSheet, reindex, rerenderTab, openSheet, tabHash, SECTION_ORDER });
 setupLists({ state, $, esc, cover, labButton, toast, showSheet, closeSheet, rerenderTab, openSheet });
+setupListening({ state, $, esc, labButton, sleeve });
 
 await load();
 addEventListener('hashchange', route);
